@@ -2087,7 +2087,7 @@
     "size": "~600 (early 2026)",
     "location": null,
     "rto": null,
-    "status": "engaged",
+    "status": "interviewing",
     "contacts": [
       {
         "name": "Juan Carlos Troncoso",
@@ -2111,7 +2111,9 @@
           "2026-11-15 01:43 PM PT — SECOND nudge SENT Sun Nov 15, 01:43 PM PT (midday email monitor; replied to Stephanie's own Nov 12 inbound thread, jobs/career Gmail; sent id 1a1e12abeb6c1a40; To: stephanie.pavlov@ext.sierra.ai verified). Trigger: an Ashby reminder arrived Sun Nov 15 01:03 PM PT ('You have an upcoming meeting with Sierra!') showing Ashby still holds the ORIGINAL Mon Nov 16, 1:00–1:30 PM PT slot — the Nov 14 reschedule was never processed on Sierra's side, and that slot now collides with the kept Applied Intuition call. The nudge flagged the reminder, restated Monday no longer works, re-offered Tue Nov 17 / Wed Nov 18 / Thu Nov 19 at 1:00–1:30 PM PT, and asked her to update/cancel the original Monday invite in Ashby. No comp, no resume. Awaiting her pick; no Sierra calendar event until she confirms.",
           "2026-11-16 08:40 AM PT — Stephanie CONFIRMED Tue Nov 17, 13:00–1:30 PT Mon Nov 16, 08:40 AM PT (career Gmail, id 1a1e53b2a5e94519: 'Tuesday at 1:00pm PT works for me', re Models Engineering; updated invite id 1a1e53bd826df6e0 carries Tue Nov 17, 2026, 13:00–13:30 PT, Zoom https://sierra-ai.zoom.us/j/87544956500). This answers the Nov 14 reschedule proposal + Nov 15 second nudge and resolves the Mon Nov 16 collision on Sierra's side. Actions by the morning email monitor: (1) confirmation reply SENT 09:31 PT in her inbound thread (id 1a1e569ea8d9d510; To: stephanie.pavlov@ext.sierra.ai verified); (2) briefed calendar event created on primary (life): 'Sierra intro call — Stephanie Pavlov (Models Engineering)', event m59spcufsm07ni29pt9oar1ut4, with company brief, talking points and Zoom link. Stephanie replied 'Thanks for confirming!' at 12:40 PT (no action needed).",
           "2026-11-23 10:30 AM PT — follow-up SENT by the daily sweep Mon Nov 23, 10:30 AM PT (email, career Gmail, in-thread reply to her 2026-11-16 12:40 PT message; sent id 1a209ac1eac67a38; To: stephanie.pavlov@ext.sierra.ai verified). This is the thread's ONE post-intro follow-up, per the Nov 20–22 sweeps' Mon Nov 23 revisit plan (intro held Tue Nov 17, Models Engineering; ~6 days silent since). Gist: thanked her for the intro, re-stated interest in the Models team, asked about next steps. Cold check Nov 26 if still silent.",
-          "2026-11-23 10:30 PT — OOO auto-reply Mon Nov 23, 10:30 PT (career Gmail, id 1a209ac91032e643; read by the 2026-11-23 midday email monitor) to today's follow-up: Stephanie is out of office Nov 23–27; urgent contact is Tooba@ext.sierra.ai, otherwise she will respond on return. No message was sent to Tooba; the follow-up is parked until her return Nov 28+."
+          "2026-11-23 10:30 PT — OOO auto-reply Mon Nov 23, 10:30 PT (career Gmail, id 1a209ac91032e643; read by the 2026-11-23 midday email monitor) to today's follow-up: Stephanie is out of office Nov 23–27; urgent contact is Tooba@ext.sierra.ai, otherwise she will respond on return. No message was sent to Tooba; the follow-up is parked until her return Nov 28+.",
+          "2026-11-30 — marked COLD per one-max rule by the daily follow-up sweep: the thread's ONE post-intro email follow-up was sent 2026-11-23 (career Gmail, in-thread; intro call held Tue Nov 17, Models Engineering); the only reply was her OOO auto-reply (OOO Nov 23–27). Cold check was deferred Nov 26–29 for the OOO and fell due today; verified still silent 2026-11-30 (career Gmail search after 2026-11-22 returns only the Nov 23 follow-up + OOO auto-reply; jobs Gmail Sierra search empty; live LinkedIn thread read 10:29–10:34 AM PT holds only Rui's Nov 12 intro, no reply, no Seen). Nothing sent to her today. Sierra needs a fresh recruiter line.",
+          "2026-11-30 11:06 AM PT — REVIVED the same day (supersedes the morning's cold mark): Stephanie EMAILED (career Gmail, id 1a22de761ee170b7, 'Sierra Next Steps - Models team') that the Models team decided to advance Rui to a Systems Design interview and asked if he was still interested; a Sierra Recruiting Ashby application-request arrived the same minute (id 1a22dd9f2cb6a518). Reply SENT 2026-11-30 11:43 AM PT (id 1a22dfc15203113c) confirming interest and proposing Dec 3 / Dec 4 / Dec 10 / Dec 14, 2026 at 10:00–11:00 AM PT. The Ashby application/information form was submitted the same day (Software Engineer, Platform — Platform Engineering, SF on-site; standard answers + v6 resume; no confirmation number shown). Awaiting Stephanie's date confirmation — no calendar event yet."
         ]
       },
       {
@@ -2195,6 +2197,14 @@
       {
         "date": "2026-11-23",
         "text": "Follow-up SENT to Stephanie Pavlov Mon Nov 23, 10:30 AM PT (email, career Gmail, in-thread; the thread's ONE post-intro follow-up, per the Nov 20–22 revisit plan; intro held Nov 17, ~6 days silent). Her OOO auto-reply (10:30 PT) says she is out Nov 23–27 (urgent contact Tooba@ext.sierra.ai) — no message sent to Tooba; follow-up parked until her return. Cold check Nov 26 per the sweep."
+      },
+      {
+        "date": "2026-11-30",
+        "text": "Stephanie Pavlov marked COLD per one-max rule (ONE post-intro follow-up sent Nov 23 by email; OOO Nov 23–27; no reply after her return — verified in Gmail + live LinkedIn read). No more nudges; Sierra needs a fresh recruiter line."
+      },
+      {
+        "date": "2026-11-30",
+        "text": "ADVANCEMENT (same-day reversal of the morning cold mark): Stephanie Pavlov emailed Mon Nov 30, 11:06 AM PT — the Models team is advancing Rui to a Systems Design interview. Reply sent 11:43 AM PT confirming interest and proposing Dec 3 / Dec 4 / Dec 10 / Dec 14, 2026 at 10:00–11:00 AM PT; Ashby application/information form submitted the same day (Software Engineer, Platform). Awaiting her date confirmation; no calendar event yet."
       }
     ],
     "intel": {
