@@ -1879,11 +1879,14 @@
         "date": "2026-10-02"
       },
       {
-        "name": "Mike Lazarin",
-        "role": "Senior Technical Recruiter/Sourcer",
+        "name": "Mike Anthony Lazarin",
+        "role": "Hardware Recruiter",
         "linkedin": null,
-        "contact_status": "invited",
-        "date": "2026-10-12"
+        "contact_status": "connected",
+        "date": "2026-12-03",
+        "history": [
+          "2026-12-03 — ACCEPTED Rui's Oct 12 LinkedIn invitation (live-verified in the Dec 3 morning monitor: Connections 7,953 -> 7,955, Sent 179 -> 177, Recently Added top Mike Anthony Lazarin Dec 3; career-Gmail accept notification 08:53 PT). Rui's own intro was already in-thread (Dec 3, 08:24 AM PT, Groq inference angle, seen by Mike) — the monitor sent no duplicate. No reply from Mike yet. Note: the 2026-10-12 diligence flags Groq AVOID — do not pursue."
+        ]
       },
       {
         "name": "Alan Rice",
@@ -1920,6 +1923,10 @@
       {
         "date": "2026-10-12",
         "text": "Wave 5: invites sent to Alan Rice (COO, ex-Meta) and Sinclair Schuller (CTO) — both verified current post-Nvidia-deal hires. NOTE: the 2026-10-12 diligence flags Groq AVOID; do not pursue if they accept"
+      },
+      {
+        "date": "2026-12-03",
+        "text": "Mike Anthony Lazarin (Hardware Recruiter) ACCEPTED Rui's Oct 12 LinkedIn invite Thu Dec 3 (live-verified: Connections 7,955). Rui's intro was already in-thread that morning (08:24 AM PT, seen by Mike); no reply yet. Standing diligence flag: Groq AVOID (2026-10-12) — do not pursue."
       }
     ],
     "intel": {
@@ -2113,7 +2120,8 @@
           "2026-11-23 10:30 AM PT — follow-up SENT by the daily sweep Mon Nov 23, 10:30 AM PT (email, career Gmail, in-thread reply to her 2026-11-16 12:40 PT message; sent id 1a209ac1eac67a38; To: stephanie.pavlov@ext.sierra.ai verified). This is the thread's ONE post-intro follow-up, per the Nov 20–22 sweeps' Mon Nov 23 revisit plan (intro held Tue Nov 17, Models Engineering; ~6 days silent since). Gist: thanked her for the intro, re-stated interest in the Models team, asked about next steps. Cold check Nov 26 if still silent.",
           "2026-11-23 10:30 PT — OOO auto-reply Mon Nov 23, 10:30 PT (career Gmail, id 1a209ac91032e643; read by the 2026-11-23 midday email monitor) to today's follow-up: Stephanie is out of office Nov 23–27; urgent contact is Tooba@ext.sierra.ai, otherwise she will respond on return. No message was sent to Tooba; the follow-up is parked until her return Nov 28+.",
           "2026-11-30 — marked COLD per one-max rule by the daily follow-up sweep: the thread's ONE post-intro email follow-up was sent 2026-11-23 (career Gmail, in-thread; intro call held Tue Nov 17, Models Engineering); the only reply was her OOO auto-reply (OOO Nov 23–27). Cold check was deferred Nov 26–29 for the OOO and fell due today; verified still silent 2026-11-30 (career Gmail search after 2026-11-22 returns only the Nov 23 follow-up + OOO auto-reply; jobs Gmail Sierra search empty; live LinkedIn thread read 10:29–10:34 AM PT holds only Rui's Nov 12 intro, no reply, no Seen). Nothing sent to her today. Sierra needs a fresh recruiter line.",
-          "2026-11-30 11:06 AM PT — REVIVED the same day (supersedes the morning's cold mark): Stephanie EMAILED (career Gmail, id 1a22de761ee170b7, 'Sierra Next Steps - Models team') that the Models team decided to advance Rui to a Systems Design interview and asked if he was still interested; a Sierra Recruiting Ashby application-request arrived the same minute (id 1a22dd9f2cb6a518). Reply SENT 2026-11-30 11:43 AM PT (id 1a22dfc15203113c) confirming interest and proposing Dec 3 / Dec 4 / Dec 10 / Dec 14, 2026 at 10:00–11:00 AM PT. The Ashby application/information form was submitted the same day (Software Engineer, Platform — Platform Engineering, SF on-site; standard answers + v6 resume; no confirmation number shown). Awaiting Stephanie's date confirmation — no calendar event yet."
+          "2026-11-30 11:06 AM PT — REVIVED the same day (supersedes the morning's cold mark): Stephanie EMAILED (career Gmail, id 1a22de761ee170b7, 'Sierra Next Steps - Models team') that the Models team decided to advance Rui to a Systems Design interview and asked if he was still interested; a Sierra Recruiting Ashby application-request arrived the same minute (id 1a22dd9f2cb6a518). Reply SENT 2026-11-30 11:43 AM PT (id 1a22dfc15203113c) confirming interest and proposing Dec 3 / Dec 4 / Dec 10 / Dec 14, 2026 at 10:00–11:00 AM PT. The Ashby application/information form was submitted the same day (Software Engineer, Platform — Platform Engineering, SF on-site; standard answers + v6 resume; no confirmation number shown). Awaiting Stephanie's date confirmation — no calendar event yet.",
+          "2026-12-01 — Systems Design interview BOOKED for Fri Dec 4, 2026, 10:00–11:00 AM PT on Zoom with Pedram Razavi (Models team), from Rui's Nov 30 proposals. Full-context calendar event created; Rui's confirmation reply was sent reply-all to Stephanie and Christian Oh."
         ]
       },
       {
@@ -2143,6 +2151,26 @@
         "linkedin": null,
         "contact_status": "invited",
         "date": "2026-10-12"
+      },
+      {
+        "name": "Pedram Razavi",
+        "role": "Models team interviewer (ML Systems Design)",
+        "linkedin": null,
+        "contact_status": "existing",
+        "date": "2026-12-01",
+        "history": [
+          "2026-12-01 — named as the interviewer for Rui's ML Systems Design round, booked Fri Dec 4, 2026, 10:00–11:00 AM PT on Zoom."
+        ]
+      },
+      {
+        "name": "Christian Oh",
+        "role": "Sierra recruiting contact",
+        "linkedin": null,
+        "contact_status": "existing",
+        "date": "2026-12-02",
+        "history": [
+          "2026-12-02 09:16 AM PT — Christian acknowledged Rui's confirmation of the Fri Dec 4 Systems Design interview; no action needed."
+        ]
       }
     ],
     "timeline": [
@@ -2205,6 +2233,14 @@
       {
         "date": "2026-11-30",
         "text": "ADVANCEMENT (same-day reversal of the morning cold mark): Stephanie Pavlov emailed Mon Nov 30, 11:06 AM PT — the Models team is advancing Rui to a Systems Design interview. Reply sent 11:43 AM PT confirming interest and proposing Dec 3 / Dec 4 / Dec 10 / Dec 14, 2026 at 10:00–11:00 AM PT; Ashby application/information form submitted the same day (Software Engineer, Platform). Awaiting her date confirmation; no calendar event yet."
+      },
+      {
+        "date": "2026-12-01",
+        "text": "Systems Design interview BOOKED: Fri Dec 4, 2026, 10:00–11:00 AM PT on Zoom with Pedram Razavi (Models team) — Stephanie Pavlov's pick from Rui's Nov 30 proposals (Dec 3/4/10/14). Calendar event created; confirmation reply sent reply-all to Stephanie Pavlov and Christian Oh."
+      },
+      {
+        "date": "2026-12-02",
+        "text": "Christian Oh (Sierra) acknowledged Rui's Dec 1 confirmation Wed Dec 2, 09:16 AM PT ('Of course! Let us know if you need anything'). The Fri Dec 4 Systems Design interview stands; no action needed."
       }
     ],
     "intel": {
@@ -2228,6 +2264,13 @@
         "title": "Intro call — CONFIRMED",
         "people": "Stephanie Pavlov (Senior Technical Recruiter)",
         "notes": "Zoom https://sierra-ai.zoom.us/j/87544956500 (Meeting ID 87544956500) — confirmed by Stephanie Mon Nov 16, 08:40 AM PT (career Gmail) after the Nov 14 reschedule proposal and Nov 15 second nudge; confirmation reply sent 09:31 PT (To verified). Calendar event m59spcufsm07ni29pt9oar1ut4 with company brief + talking points. Topic: Models Engineering intro. HELD as booked Tue Nov 17, 2026 (per the 2026-11-23 follow-up sweep)."
+      },
+      {
+        "date": "2026-12-04",
+        "time": "10:00–11:00 AM PT",
+        "title": "ML Systems Design interview — BOOKED",
+        "people": "Pedram Razavi (Models team); contacts Stephanie Pavlov, Christian Oh",
+        "notes": "Zoom — booked Dec 1, 2026 from Stephanie Pavlov's Nov 30 advancement email and Rui's proposed dates. Calendar event created with full context; confirmation reply sent reply-all Dec 1; Christian Oh acknowledged Dec 2, 09:16 AM PT."
       }
     ]
   },
@@ -4928,14 +4971,22 @@
         "name": "Musthaq Ahamed",
         "role": "Talent Acquisition Business Partner",
         "linkedin": "https://www.linkedin.com/in/musthaqahamed-hr/",
-        "contact_status": "invited",
-        "date": "2026-10-08"
+        "contact_status": "connected",
+        "date": "2026-12-02",
+        "history": [
+          "2026-12-02 — ACCEPTED Rui's Oct 8 LinkedIn invitation (live-verified in the Dec 3 morning monitor: Recently Added Musthaq Ahamed Dec 2).",
+          "2026-12-02 09:25 PM PT — Musthaq MESSAGED (LinkedIn): 'Hi, thanks for reaching out! I'm no longer associated with Galileo, which has since been acquired by Cisco. However, happy to stay connected and explore potential opportunities in the future.' No ask (no fit/resume/comp/scheduling question) — the monitor sent no reply."
+        ]
       }
     ],
     "timeline": [
       {
         "date": "2026-10-08",
         "text": "Wave 3: invites sent to Taylor Rachor and Musthaq Ahamed — personal notes"
+      },
+      {
+        "date": "2026-12-02",
+        "text": "Musthaq Ahamed ACCEPTED Rui's Oct 8 LinkedIn invite Wed Dec 2 and messaged that evening (21:25 PT): he is no longer associated with Galileo (acquired by Cisco) but is happy to stay connected. No ask; no reply sent."
       }
     ],
     "intel": {
@@ -6324,7 +6375,8 @@
           "2026-11-17 — HM screen RESCHEDULED Tue Nov 17: Alicia EMAILED 11:18 AM PT (career Gmail, id 1a1eaf2c019687cd) that the SVP's calendar shifted and asked Fri Nov 20 15:00 or 16:00 PT instead of 14:30. Rui REPLIED 12:03 PT (sent id 1a1eb1b59fe361b9) accepting 15:00–15:30 PT. Alicia's final CONFIRMED invite arrived 12:28 PT (id 1a1eb32915cdee39, body read in full): Hiring Manager Screen with Nikhil Gandhi (SVP Engineering, Yahoo Mail), Fri Nov 20, 2026, 15:00–15:30 PT, Google Meet https://meet.google.com/ncg-fmrw-qte, Senior Principal AI/ML Architect — Yahoo Mail (JR0026993); the invite notes no AI note-taking/transcription tools during the interview. The midday email monitor verified the briefed calendar event already sits at Fri Nov 20 15:00 PT with the new Meet link — no calendar change needed and no further reply sent.",
           "2026-11-19 12:29 PM PT — Automated candidate.fyi reminder Thu Nov 19, 12:29 PM PT (career Gmail, id 1a1f57fce43f0a6b; read in full by the 2026-11-19 midday email monitor): reconfirms the Hiring Manager Screen Fri Nov 20, 2026, 3:00–3:30 PM PT with Nikhil Gandhi (SVP Eng, Yahoo Mail), Senior Principal AI/ML Architect – Yahoo Mail (JR0026993), recruiter Alicia Ciaccia, Google Meet ncg-fmrw-qte, no AI note-takers. No change; no reply due.",
           "2026-11-20 03:00 PM PT — HM screen NO-SHOW Fri Nov 20, 3:00 PM PT: Nikhil Gandhi (SVP Eng, Yahoo Mail) did not appear for the confirmed 3:00–3:30 PM PT Hiring Manager Screen (Google Meet ncg-fmrw-qte, JR0026993). Rui joined on time and waited; a sweep of all three mailboxes found no reschedule, link change, or cancellation. At Rui's direction an email was SENT to Alicia Ciaccia at about 3:05 PM PT stating Rui had entered the Meet at 3 PM and was waiting, and asking whether it would proceed or be rescheduled. Awaiting Yahoo's reply / reschedule.",
-          "2026-11-20 03:06 PM PT — Alicia REPLIED Fri Nov 20, 3:06 PM PT to Rui's no-show email (reported in the 2026-11-21 daily log / verified extraction and the Nov 21 monitors): she apologized for the wait and said she believed Nikhil Gandhi had joined the Meet. She did NOT propose a reschedule. Whether Nikhil ever actually joined remains unconfirmed. No reply sent — next step is Rui's direction."
+          "2026-11-20 03:06 PM PT — Alicia REPLIED Fri Nov 20, 3:06 PM PT to Rui's no-show email (reported in the 2026-11-21 daily log / verified extraction and the Nov 21 monitors): she apologized for the wait and said she believed Nikhil Gandhi had joined the Meet. She did NOT propose a reschedule. Whether Nikhil ever actually joined remains unconfirmed. No reply sent — next step is Rui's direction.",
+          "2026-12-01 — Yahoo REJECTED Rui for Senior Principal AI/ML Architect — Yahoo Mail (JR0026993), reported by the Dec 1 evening email monitor; a duplicate Workday auto-rejection arrived Dec 2, 00:14 AM PT. The Nov 20 HM screen no-show was never rescheduled. A thank-you draft is saved in the career Gmail, NOT sent, awaiting Rui's nod. Line CLOSED."
         ]
       }
     ],
@@ -6380,6 +6432,10 @@
       {
         "date": "2026-11-20",
         "text": "Alicia Ciaccia REPLIED Fri Nov 20, 3:06 PM PT to the no-show email: apologized for the wait, said she believed Nikhil Gandhi had joined the Meet, and did not propose a reschedule. Whether Nikhil actually joined remains unconfirmed — awaiting Rui's direction on next steps."
+      },
+      {
+        "date": "2026-12-01",
+        "text": "REJECTED: Yahoo closed the JR0026993 candidacy (Senior Principal AI/ML Architect — Yahoo Mail) — rejection reported Dec 1 (duplicate Workday auto-rejection Dec 2, 00:14 AM PT). The Nov 20 Nikhil Gandhi HM screen no-show never got a reschedule. Thank-you draft saved, not sent. Line CLOSED."
       }
     ],
     "intel": {
@@ -6415,7 +6471,7 @@
     "size": null,
     "location": "Brooklyn or Remote (US) — per Natasha Kelleher's 2026-10-31 InMail",
     "rto": null,
-    "status": "engaged",
+    "status": "interviewing",
     "contacts": [
       {
         "name": "Natasha Kelleher",
@@ -6432,7 +6488,31 @@
           "2026-11-11 08:35 AM PT — Natasha REPLIED 08:35 AM PT: 'No worries!' with her Rooster reschedule link https://link.roosterinc.com/me/3zxe76lv/chat-with-etsy. The 09:30 email monitor checked the link live (America/Los_Angeles): NO 1:00 PM PT slot exists on any proposed day — Tue Nov 17: 11:00 / 11:30 AM only; Wed Nov 18: 8:00, 9:00, 9:30, 10:30 AM, 12:00, 12:30 PM; Thu Nov 19: 10:00, 10:30, 11:00, 11:30 AM. All alternatives fall outside Rui's 1:00–2:00 PM PT recruiter window (Wed 12:30 PM also hits the 12:00–1:00 PM lunch block). NOTHING was booked and no email was sent — pending Rui's pick of an off-window slot or asking Natasha for more availability. No further news in the Nov 11 midday email run or afternoon LinkedIn monitor.",
           "2026-11-14 10:30 PM PT — Intro call REBOOKED via Rooster Sat Nov 14, 10:30 PM PT (confirmation in jobs inbox, ids 1a1dde6cd059458a + calendar invite 1a1dde6ee8e2cbc6): Thu Nov 19, 2026, 10:00–10:30 AM PT with Natasha Kelleher, Google Meet https://meet.google.com/cwn-sdgu-zrf. This was Rui's own pick (Thu 10:00, priority 10:00) from the morning-only Rooster options after the Nov 11 reschedule. Full-context Calendar event already exists (gmk249md5v77n7h76lbnkb13jk, created Nov 14 10:31 PM PT, with company brief) — verified by the Nov 15 morning email monitor, no duplicate created, no reply sent. Role: Senior Staff MLE (TC can reach ~$500K per earlier diligence).",
           "2026-11-19 10:00 AM PT — Intro call HELD Thu Nov 19, 10:00–10:30 AM PT with Natasha Kelleher (Senior Staff MLE, Search Recommendations and Ads; Google Meet cwn-sdgu-zrf), as rebooked Nov 14 via Rooster. No follow-up email from Etsy had arrived as of the Nov 19 midday email monitor (jobs inbox checked). Awaiting Etsy's next steps.",
-          "2026-11-20 08:15 AM PT — ADVANCED Fri Nov 20, 8:15 AM PT: Natasha EMAILED (jobs Gmail, id 1a1f9be3e5b5a2e8, 'Next Steps'; read in full by the 2026-11-20 morning email monitor) that Frank Yang reviewed the Nov 19 intro and would love to move Rui forward. First step: formally apply via Workday for Senior Staff Machine Learning Engineer JR5795 and let her know once done; then a recruiting coordinator schedules a 45-min hiring-manager chat with Frank Yang. Her prep note: Frank focuses on depth in search / recommendations / retrieval and on examples of executing at Senior Staff level now. No reply sent and no application submitted — a formal application needs Rui's explicit go per role; flagged to him (v6 resume + standard answers ready)."
+          "2026-11-20 08:15 AM PT — ADVANCED Fri Nov 20, 8:15 AM PT: Natasha EMAILED (jobs Gmail, id 1a1f9be3e5b5a2e8, 'Next Steps'; read in full by the 2026-11-20 morning email monitor) that Frank Yang reviewed the Nov 19 intro and would love to move Rui forward. First step: formally apply via Workday for Senior Staff Machine Learning Engineer JR5795 and let her know once done; then a recruiting coordinator schedules a 45-min hiring-manager chat with Frank Yang. Her prep note: Frank focuses on depth in search / recommendations / retrieval and on examples of executing at Senior Staff level now. No reply sent and no application submitted — a formal application needs Rui's explicit go per role; flagged to him (v6 resume + standard answers ready).",
+          "2026-12-01 08:23 AM PT — Natasha followed up by email asking whether Rui is still interested in JR5795. The Workday application for Senior Staff MLE JR5795 was SUBMITTED later that day (~11:56 AM PT, jobs-email Google sign-in; candidate account verified: Status 'In Progress', Date Submitted Dec 1, 2026, no confirmation number issued). A reply to Natasha confirming the submission was sent the same day (To header verified)."
+        ]
+      },
+      {
+        "name": "Eric Jones",
+        "role": "Recruiting Coordinator, Etsy",
+        "linkedin": null,
+        "contact_status": "existing",
+        "date": "2026-12-01",
+        "history": [
+          "2026-12-01 — Eric sent the Rooster scheduling link for the 45-min Frank Yang HM chat; Rui submitted availability for Dec 3, 4, 8, 9, 10 at 1:00–3:00 PM PT (Dec 2 blocked by the portal). Rooster 'selected times' auto-confirmation received Dec 1, 19:59 PT.",
+          "2026-12-02 05:31 AM PT — Eric emailed that he is coordinating with Frank Yang and expects to send the confirmation later today.",
+          "2026-12-02 09:32 AM PT — Eric CONFIRMED the HM chat: Tue Dec 8, 2026, 2:00–2:45 PM PT with Frank Yang, Google Meet (hwe-ryqy-sqa). Full-context calendar event created; confirmation/thank-you reply sent to Eric (To header verified)."
+        ]
+      },
+      {
+        "name": "Frank Yang",
+        "role": "VP Eng, ML (Hiring Manager, JR5795)",
+        "linkedin": null,
+        "contact_status": "existing",
+        "date": "2026-12-02",
+        "history": [
+          "2026-11-20 — Frank reviewed Rui's Nov 19 intro with Natasha Kelleher and moved him forward (per Natasha's Nov 20 email); his focus per her prep note: depth in search / recommendations / retrieval and Senior Staff-level execution examples.",
+          "2026-12-02 — 45-min HM chat CONFIRMED for Tue Dec 8, 2026, 2:00–2:45 PM PT via Google Meet (hwe-ryqy-sqa), coordinated by Eric Jones."
         ]
       }
     ],
@@ -6464,6 +6544,14 @@
       {
         "date": "2026-11-20",
         "text": "ADVANCED Fri Nov 20, 8:15 AM PT: Natasha Kelleher emailed that Frank Yang reviewed the intro and wants to move Rui forward. Next step is the formal Workday application for Senior Staff MLE JR5795; after that a coordinator schedules a 45-min HM chat with Frank Yang. Application NOT submitted — awaiting Rui's go (v6 + standard answers ready)."
+      },
+      {
+        "date": "2026-12-01",
+        "text": "APPLICATION SUBMITTED: Senior Staff ML Engineer JR5795 (Search/Recommendations/Ads) via Etsy Workday, ~11:56 AM PT (candidate account verified 'In Progress', submitted Dec 1, 2026; v6 resume + standard answers; relocation answered No per Rui's standing rule). Natasha Kelleher had followed up that morning (08:23 AM PT) asking if Rui is still interested; a reply confirming submission was sent to her the same day. Awaiting coordinator scheduling of the 45-min HM chat with Frank Yang."
+      },
+      {
+        "date": "2026-12-02",
+        "text": "HM CHAT CONFIRMED: Eric Jones emailed Wed Dec 2, 09:32 AM PT — 45-min hiring-manager chat with Frank Yang (VP Eng, ML) set for Tue Dec 8, 2026, 2:00–2:45 PM PT, Google Meet (hwe-ryqy-sqa), JR5795. No calendar conflict; full-context calendar event created and a confirmation reply sent to Eric."
       }
     ],
     "intel": {
@@ -6487,6 +6575,13 @@
         "title": "Intro call — HELD (rebooked via Rooster)",
         "people": "Natasha Kelleher (Talent Partner / Principal Technical Sourcer, Etsy)",
         "notes": "Google Meet https://meet.google.com/cwn-sdgu-zrf — rebooked via Rooster Sat Nov 14, 10:30 PM PT after the Nov 11 reschedule; confirmation in jobs inbox (1a1dde6cd059458a). Rui's pick: Thu 10:00 (priority 10:00) from morning-only options. Calendar event gmk249md5v77n7h76lbnkb13jk with full company brief. Role: Senior Staff MLE, Search Recommendations and Ads. HELD as booked Thu Nov 19, 2026, 10:00–10:30 AM PT. No follow-up email from Etsy as of the Nov 19 midday email monitor — awaiting next steps."
+      },
+      {
+        "date": "2026-12-08",
+        "time": "2:00–2:45 PM PT",
+        "title": "Hiring Manager chat — CONFIRMED",
+        "people": "Frank Yang (VP Eng, ML); coordinator Eric Jones; Talent Partner Natasha Kelleher",
+        "notes": "Google Meet https://meet.google.com/hwe-ryqy-sqa — confirmed by Eric Jones Wed Dec 2, 09:32 AM PT for JR5795 Senior Staff MLE (Search/Recs/Ads), after Rui submitted availability via Rooster (Dec 3, 4, 8, 9, 10 at 1:00–3:00 PM PT). Calendar event jrs378c36ia2qd3pr1p29j2efg with company brief + talking points."
       }
     ]
   },
@@ -6531,10 +6626,11 @@
         "name": "Romer Rosales",
         "role": "VP Engineering R&D, YouTube Recommendations",
         "linkedin": null,
-        "contact_status": "invited",
-        "date": "2026-11-03",
+        "contact_status": "connected",
+        "date": "2026-12-01",
         "history": [
-          "2026-11-03 — invite SENT with a self-introduction + referral ask (profile verified first: VP Engineering R&D, YouTube Recommendations). Expansion round of Rui's Nov 3 outreach. Non-HR, no resume attached. Pending."
+          "2026-11-03 — invite SENT with a self-introduction + referral ask (profile verified first: VP Engineering R&D, YouTube Recommendations). Expansion round of Rui's Nov 3 outreach. Non-HR, no resume attached. Pending.",
+          "2026-12-01 — ACCEPTED Rui's Nov 3 LinkedIn invitation (career-Gmail accept notification 10:53 AM PT; live-verified in the Dec 1 afternoon monitor: Connections 7,952 -> 7,953, Sent 180 -> 179, Recently Added top Romer Rosales Dec 1). Rui's own outbound was already in-thread (Dec 1, 10:49 AM PT: Senior Staff MLE Search Ranking at Coupang, asked about Staff ML roles / referral / hiring-manager pointer, resume ready). No reply from Romer yet; the monitor sent nothing."
         ]
       },
       {
@@ -6664,6 +6760,10 @@
       {
         "date": "2026-11-27",
         "text": "Kyle Richey LinkedIn status clarified Fri Nov 27: he is a pending Received LinkedIn invitation only (email reminder 08:53 AM PT) — no message thread, no invitation note. No accept/ignore/message taken, pending Rui's decision. Phase 1 remains confirmed for Fri Dec 11, 2026 via the email/coordinator line."
+      },
+      {
+        "date": "2026-12-01",
+        "text": "Romer Rosales (VP Engineering R&D, YouTube Recommendations) ACCEPTED Rui's Nov 3 LinkedIn invite Tue Dec 1 (accept notification 10:53 AM PT; live-verified: Connections 7,953). Rui's outbound intro was already in-thread that morning (10:49 AM PT) asking about Staff ML roles / referral; no reply from Romer yet."
       }
     ],
     "intel": {
@@ -7084,7 +7184,7 @@
     "size": null,
     "location": "Santa Clara, CA",
     "rto": null,
-    "status": "engaged",
+    "status": "interviewing",
     "contacts": [
       {
         "name": "Huang Chao",
@@ -7111,6 +7211,18 @@
         "date": "2026-11-06",
         "history": [
           "2026-11-06 — inbound LinkedIn invitation in Received (initially logged under Integra Tech Advisors; live headline later verified as Staff Technical Recruiter, Search & Talent Acquisition at Palo Alto Networks). No message, no accept/reply — flagged only, Rui's call. A LinkedIn reminder for this week-old invite arrived 2026-11-13 10:53 PM PT (career Gmail); no action taken. Separate line from Huang Chao's HM-direct post."
+        ]
+      },
+      {
+        "name": "Savion Agard",
+        "role": "Recruiter, Palo Alto Networks (via Workday)",
+        "linkedin": null,
+        "contact_status": "existing",
+        "date": "2026-12-02",
+        "history": [
+          "2026-12-02 11:26 AM PT — Savion emailed via Workday inviting Rui to additional interviews for Principal MLE (Advanced Threat Protection), JR-024724, and asked for availability (no scheduling link). Rui's calendar-checked availability reply was sent the same day (To sagard@paloaltonetworks.com, verified): Fri Dec 4 1–2 PM; Tue Dec 8 / Wed Dec 9 / Thu Dec 10 10–11 AM or 1–2 PM; Fri Dec 11 10–11 AM PT. Awaiting his scheduling.",
+          "2026-12-03 08:26 AM PT — Savion EMAILED (jobs Gmail) confirming he will call Rui TODAY Thu Dec 3 at 3:00 PM PT (the slot Rui proposed Dec 2 evening). Confirmation reply sent 09:29 PT (To sagard@paloaltonetworks.com, verified); calendar event created 15:00-15:30 PT. The ~4h Santa Clara onsite date is to be settled on this call, not yet booked.",
+          "2026-12-03 09:44 AM PT — Savion EMAILED moving today's call to 3:30 PM PT ('Actually, I'll give you a call at 3:30pm today. Apologies.'). Confirmation reply sent 13:42 PT (To verified); calendar event moved to 15:30-16:00 PT today. Onsite date still to be settled on this call."
         ]
       }
     ],
@@ -7146,6 +7258,14 @@
       {
         "date": "2026-11-23",
         "text": "Application SUBMITTED Mon Nov 23, 2026 — Principal Machine Learning Engineer (Advanced Threat Protection), JR-024724, Santa Clara (jobs email only). Rui clicked the Workday verification link himself (~22:36 PT), the submission completed that evening, and Candidate Home shows status Under Review (Date Submitted November 23, 2026); Workday confirmation email 22:52 PT. Supersedes the Nov 18–19 blocked state. Next: Rui's WeChat ping to Huang Chao."
+      },
+      {
+        "date": "2026-12-02",
+        "text": "NEXT ROUND: Savion Agard (via Workday) emailed Wed Dec 2, 11:26 AM PT inviting Rui to additional interviews for Principal MLE (Advanced Threat Protection), JR-024724, and asked for availability. Availability reply sent the same day (calendar-checked; avoids Dec 3 Quest, Dec 7 Applied onsite, Dec 11 Google rounds and the lunch block). Awaiting scheduling; prep page to be built once the round is scheduled."
+      },
+      {
+        "date": "2026-12-03",
+        "text": "PHONE CHAT CONFIRMED + MOVED: Savion Agard emailed Thu Dec 3, 08:26 AM PT confirming a call today at 3:00 PM PT to settle the ~4h Santa Clara onsite date for JR-024724; he then moved it to 3:30 PM PT (09:44 AM PT email). Both confirmations replied to (To verified) and the calendar event was moved to 15:30-16:00 PT. Onsite date not yet set — pending this call."
       }
     ],
     "intel": {
@@ -7168,6 +7288,13 @@
         "title": "Call with hiring manager — BOOKED (rescheduled from Nov 17)",
         "people": "Huang Chao (Hiring Manager, Palo Alto Networks)",
         "notes": "Zoom (same link as the Nov 17 invite) — rescheduled by Huang Chao Tue Nov 17, 16:03 PT from Tue Nov 17, 16:00–17:00 PT; calendar auto-updated, no conflict. Re the Principal DS/ML role (later identified as Principal ML Engineer, Advanced Threat Protection, JR-024724)."
+      },
+      {
+        "date": "2026-12-03",
+        "time": "3:30-4:00 PM PT",
+        "title": "Phone chat with Savion Agard (onsite scheduling) — CONFIRMED, moved from 3:00 PM",
+        "people": "Savion Agard (Recruiter, Palo Alto Networks)",
+        "notes": "Phone — Savion calls Rui. Confirmed by Savion's email Thu Dec 3, 08:26 AM PT for 3:00 PM, then moved by his 09:44 AM PT email to 3:30-4:00 PM PT; Rui confirmed both times (replies verified) and the calendar event was moved to 15:30-16:00 PT. Purpose: settle the date for the ~4h in-person onsite in Santa Clara for Principal MLE Advanced Threat Protection (JR-024724). Onsite date not yet booked."
       }
     ]
   },
