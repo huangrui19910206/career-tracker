@@ -1,4 +1,4 @@
-const BUILD_DATE = "Dec 04, 2026";
+const BUILD_DATE = "Dec 05, 2026";
 const COMPANIES = [
   {
     "slug": "airbyte",
@@ -5508,7 +5508,8 @@ const COMPANIES = [
           "2026-11-23 10:30 PT — OOO auto-reply Mon Nov 23, 10:30 PT (career Gmail, id 1a209ac91032e643; read by the 2026-11-23 midday email monitor) to today's follow-up: Stephanie is out of office Nov 23–27; urgent contact is Tooba@ext.sierra.ai, otherwise she will respond on return. No message was sent to Tooba; the follow-up is parked until her return Nov 28+.",
           "2026-11-30 — marked COLD per one-max rule by the daily follow-up sweep: the thread's ONE post-intro email follow-up was sent 2026-11-23 (career Gmail, in-thread; intro call held Tue Nov 17, Models Engineering); the only reply was her OOO auto-reply (OOO Nov 23–27). Cold check was deferred Nov 26–29 for the OOO and fell due today; verified still silent 2026-11-30 (career Gmail search after 2026-11-22 returns only the Nov 23 follow-up + OOO auto-reply; jobs Gmail Sierra search empty; live LinkedIn thread read 10:29–10:34 AM PT holds only Rui's Nov 12 intro, no reply, no Seen). Nothing sent to her today. Sierra needs a fresh recruiter line.",
           "2026-11-30 11:06 AM PT — REVIVED the same day (supersedes the morning's cold mark): Stephanie EMAILED (career Gmail, id 1a22de761ee170b7, 'Sierra Next Steps - Models team') that the Models team decided to advance Rui to a Systems Design interview and asked if he was still interested; a Sierra Recruiting Ashby application-request arrived the same minute (id 1a22dd9f2cb6a518). Reply SENT 2026-11-30 11:43 AM PT (id 1a22dfc15203113c) confirming interest and proposing Dec 3 / Dec 4 / Dec 10 / Dec 14, 2026 at 10:00–11:00 AM PT. The Ashby application/information form was submitted the same day (Software Engineer, Platform — Platform Engineering, SF on-site; standard answers + v6 resume; no confirmation number shown). Awaiting Stephanie's date confirmation — no calendar event yet.",
-          "2026-12-01 — Systems Design interview BOOKED for Fri Dec 4, 2026, 10:00–11:00 AM PT on Zoom with Pedram Razavi (Models team), from Rui's Nov 30 proposals. Full-context calendar event created; Rui's confirmation reply was sent reply-all to Stephanie and Christian Oh."
+          "2026-12-01 — Systems Design interview BOOKED for Fri Dec 4, 2026, 10:00–11:00 AM PT on Zoom with Pedram Razavi (Models team), from Rui's Nov 30 proposals. Full-context calendar event created; Rui's confirmation reply was sent reply-all to Stephanie and Christian Oh.",
+          "2026-12-04 — cc'd on the no-show chase email to Christian Oh about the Dec 4 Systems Design round; Christian replied 11:22 AM PT suggesting Rui and Pedram did connect, and Rui confirmed 11:26 AM PT 'Yes, we are all set.' Loop closed."
         ]
       },
       {
@@ -5546,7 +5547,8 @@ const COMPANIES = [
         "contact_status": "existing",
         "date": "2026-12-01",
         "history": [
-          "2026-12-01 — named as the interviewer for Rui's ML Systems Design round, booked Fri Dec 4, 2026, 10:00–11:00 AM PT on Zoom."
+          "2026-12-01 — named as the interviewer for Rui's ML Systems Design round, booked Fri Dec 4, 2026, 10:00–11:00 AM PT on Zoom.",
+          "2026-12-04 — Systems Design round (10:00-11:00 AM PT, Zoom) ended in conflicting accounts: Rui first reported Pedram did not join and he was alone in the room; a no-show chase email was sent to Christian Oh (cc Eleni and Stephanie Pavlov) offering Dec 10 / Dec 14, 10:00 AM PT reschedules. Christian replied 11:22 AM PT that he checked with Pedram and 'it looks like you two were able to connect?' Rui himself replied 11:26 AM PT 'Yes, we are all set.' Loop closed on Rui's word — round counts as completed, no further follow-up."
         ]
       },
       {
@@ -5556,7 +5558,8 @@ const COMPANIES = [
         "contact_status": "existing",
         "date": "2026-12-02",
         "history": [
-          "2026-12-02 09:16 AM PT — Christian acknowledged Rui's confirmation of the Fri Dec 4 Systems Design interview; no action needed."
+          "2026-12-02 09:16 AM PT — Christian acknowledged Rui's confirmation of the Fri Dec 4 Systems Design interview; no action needed.",
+          "2026-12-04 11:22 AM PT — Christian REPLIED to Rui's 11:08 AM PT no-show flag about today's 10:00 AM PT Systems Design round with Pedram Razavi: said he checked with Pedram and 'it looks like you two were able to connect?' Rui himself replied 11:26 AM PT 'Yes, we are all set.' Thread closed; no further follow-up."
         ]
       }
     ],
@@ -5628,6 +5631,10 @@ const COMPANIES = [
       {
         "date": "2026-12-02",
         "text": "Christian Oh (Sierra) acknowledged Rui's Dec 1 confirmation Wed Dec 2, 09:16 AM PT ('Of course! Let us know if you need anything'). The Fri Dec 4 Systems Design interview stands; no action needed."
+      },
+      {
+        "date": "2026-12-04",
+        "text": "Systems Design round with Pedram Razavi (Models team, 10:00-11:00 AM PT, Zoom) — conflicting accounts resolved as COMPLETED: Rui first reported a no-show and a chase email went to Christian Oh (cc Eleni/Stephanie) offering Dec 10/14 reschedules; Christian replied 11:22 AM PT that Pedram thought they connected, and Rui replied 11:26 AM PT 'Yes, we are all set.' Loop closed, no further follow-up."
       }
     ],
     "intel": {
@@ -5655,9 +5662,9 @@ const COMPANIES = [
       {
         "date": "2026-12-04",
         "time": "10:00–11:00 AM PT",
-        "title": "ML Systems Design interview — BOOKED",
+        "title": "ML Systems Design interview — HELD (closed Dec 4)",
         "people": "Pedram Razavi (Models team); contacts Stephanie Pavlov, Christian Oh",
-        "notes": "Zoom — booked Dec 1, 2026 from Stephanie Pavlov's Nov 30 advancement email and Rui's proposed dates. Calendar event created with full context; confirmation reply sent reply-all Dec 1; Christian Oh acknowledged Dec 2, 09:16 AM PT."
+        "notes": "Zoom — booked Dec 1, 2026 from Stephanie Pavlov's Nov 30 advancement email and Rui's proposed dates. Calendar event created with full context; confirmation reply sent reply-all Dec 1; Christian Oh acknowledged Dec 2, 09:16 AM PT. Dec 4 outcome: conflicting accounts (Rui first reported a no-show; chase email sent to Christian Oh) resolved when Christian replied 11:22 AM PT suggesting they connected and Rui confirmed 11:26 AM PT 'Yes, we are all set.' Round counts as completed; loop closed."
       }
     ]
   },
@@ -7402,7 +7409,8 @@ const COMPANIES = [
         "date": "2026-12-01",
         "history": [
           "2026-11-03 — invite SENT with a self-introduction + referral ask (profile verified first: VP Engineering R&D, YouTube Recommendations). Expansion round of Rui's Nov 3 outreach. Non-HR, no resume attached. Pending.",
-          "2026-12-01 — ACCEPTED Rui's Nov 3 LinkedIn invitation (career-Gmail accept notification 10:53 AM PT; live-verified in the Dec 1 afternoon monitor: Connections 7,952 -> 7,953, Sent 180 -> 179, Recently Added top Romer Rosales Dec 1). Rui's own outbound was already in-thread (Dec 1, 10:49 AM PT: Senior Staff MLE Search Ranking at Coupang, asked about Staff ML roles / referral / hiring-manager pointer, resume ready). No reply from Romer yet; the monitor sent nothing."
+          "2026-12-01 — ACCEPTED Rui's Nov 3 LinkedIn invitation (career-Gmail accept notification 10:53 AM PT; live-verified in the Dec 1 afternoon monitor: Connections 7,952 -> 7,953, Sent 180 -> 179, Recently Added top Romer Rosales Dec 1). Rui's own outbound was already in-thread (Dec 1, 10:49 AM PT: Senior Staff MLE Search Ranking at Coupang, asked about Staff ML roles / referral / hiring-manager pointer, resume ready). No reply from Romer yet; the monitor sent nothing.",
+          "2026-12-04 10:31 AM PT — follow-up SENT by the daily sweep (LinkedIn DM, the thread's ONE allowed follow-up; confirmed in-thread). Profile verified live first: VP Engineering R&D - YouTube Recommendations, Santa Clara. Thread held only Rui's Dec 1 10:49 AM PT outbound (Staff ML / YouTube Recommendations, referral / hiring-manager pointer, resume offered), no reply, no prior follow-up. Gist: floated the Dec 1 note back up, asked for a brief chat or a hiring-manager pointer, offered resume. Cold check Dec 7 if still silent."
         ]
       },
       {
@@ -7536,6 +7544,10 @@ const COMPANIES = [
       {
         "date": "2026-12-01",
         "text": "Romer Rosales (VP Engineering R&D, YouTube Recommendations) ACCEPTED Rui's Nov 3 LinkedIn invite Tue Dec 1 (accept notification 10:53 AM PT; live-verified: Connections 7,953). Rui's outbound intro was already in-thread that morning (10:49 AM PT) asking about Staff ML roles / referral; no reply from Romer yet."
+      },
+      {
+        "date": "2026-12-04",
+        "text": "Follow-up SENT to Romer Rosales Fri Dec 4, 10:31 AM PT (LinkedIn DM, the thread's ONE allowed follow-up; profile + thread verified live first). His Dec 1 acceptance thread held only Rui's Dec 1 outbound — no reply yet. Cold check Dec 7."
       }
     ],
     "intel": {
