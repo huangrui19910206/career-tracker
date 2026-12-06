@@ -1,4 +1,4 @@
-const BUILD_DATE = "Dec 05, 2026";
+const BUILD_DATE = "Dec 06, 2026";
 const COMPANIES = [
   {
     "slug": "airbyte",
@@ -1400,6 +1400,43 @@ const COMPANIES = [
       "comp": "Recruiter-stated in the pitch (2026-11-25): base up to $198K + equity for the Senior MLE role. Realistic TC well below Rui's ~$500K Senior Staff target.",
       "notes": [
         "Diligence 2026-11-25: Button, founded 2013/14, NYC, mobile commerce optimization / creator & affiliate platform; ~$64.3M raised (Series C $30M in 2019, Icon Ventures), last reported valuation ~$226M, strategic PE growth investment from PSG in Jun 2025; 2025 App GMS $2.9B, +91% YoY."
+      ]
+    },
+    "interviews": []
+  },
+  {
+    "slug": "centralize",
+    "name": "Centralize",
+    "tagline": "Relationship-intelligence platform for enterprise revenue teams — Founding MLE inbound via Wellfound Labs",
+    "valuation": null,
+    "valuation_detail": "Series A, Jul 2026; $19M total raised (NEA, Salesforce Ventures, YC) — diligence 2026-12-05",
+    "size": "~25 people",
+    "location": "NYC + SF hubs; role remote US",
+    "rto": null,
+    "status": "researching",
+    "contacts": [
+      {
+        "name": "Em Rhodenbaugh",
+        "role": "Recruiter, Wellfound Labs (pitching Centralize)",
+        "linkedin": null,
+        "contact_status": "inbound_pending",
+        "date": "2026-12-05",
+        "history": [
+          "2026-12-05 06:09 AM PT — cold INBOUND email (career Gmail; read by the 2026-12-05 morning email monitor): Founding Machine Learning Engineer at Centralize, a relationship-intelligence platform for enterprise revenue teams; new research arm on layered knowledge graphs / ambient agents; ~25 people, NYC+SF hubs, remote US, $200K–$350K base + equity, Series A led by NEA with Salesforce Ventures + YC. Per the cold-inbound rule, diligence was done first and NO reply was sent — flagged to Rui, awaiting his decision.",
+          "2026-12-05 — Diligence (2026-12-05 morning email monitor, web-verified): Centralize founded 2023 by Rachit Kataria (ex-Facebook Shops founding engineer) and Will Wang (ex-Slack Huddles lead); Series A July 2026, $19M total raised (NEA / Salesforce Ventures / YC); the role is listed publicly as 'Founding Machine Learning Engineer' (Wellfound). Customers named: Webflow, Intercom, Brex, ElevenLabs. Assessment: very early-stage (Series A, ~25 people, narrow sales-CRM vertical) vs Rui's Series C–F / high-growth platform target, and level/comp mismatch — founding MLE, base $200–350K, realistic TC well below the ~$500K Senior Staff anchor, equity is early-stage lottery. Recommendation: PASS. No reply sent."
+        ]
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-05",
+        "text": "Cold inbound: Em Rhodenbaugh (Wellfound Labs) emailed Sat Dec 5, 06:09 AM PT pitching a Founding MLE role at Centralize (relationship-intelligence platform; layered knowledge graphs / ambient agents research arm; ~25 people, remote US, $200–350K base + equity). Diligence: founded 2023 (Rachit Kataria, ex-Facebook Shops; Will Wang, ex-Slack Huddles), Series A Jul 2026, $19M raised (NEA / Salesforce Ventures / YC) — very early-stage, narrow vertical, comp/level well below Rui's ~$500K Senior Staff target. Flagged to Rui with a PASS recommendation; no reply sent."
+      }
+    ],
+    "intel": {
+      "comp": "Recruiter-stated in the pitch (2026-12-05): $200K–$350K base + equity for the Founding MLE role. Realistic TC well below Rui's ~$500K Senior Staff target.",
+      "notes": [
+        "Diligence 2026-12-05: Centralize, founded 2023, relationship-intelligence platform for enterprise revenue teams; founders Rachit Kataria (ex-Facebook Shops founding engineer) and Will Wang (ex-Slack Huddles lead); Series A July 2026, $19M total raised (NEA / Salesforce Ventures / YC); role listed publicly as 'Founding Machine Learning Engineer' (Wellfound); customers named: Webflow, Intercom, Brex, ElevenLabs."
       ]
     },
     "interviews": []
