@@ -1,4 +1,4 @@
-const BUILD_DATE = "Dec 07, 2026";
+const BUILD_DATE = "Dec 08, 2026";
 const COMPANIES = [
   {
     "slug": "airbyte",
@@ -1423,7 +1423,8 @@ const COMPANIES = [
         "date": "2026-12-05",
         "history": [
           "2026-12-05 06:09 AM PT — cold INBOUND email (career Gmail; read by the 2026-12-05 morning email monitor): Founding Machine Learning Engineer at Centralize, a relationship-intelligence platform for enterprise revenue teams; new research arm on layered knowledge graphs / ambient agents; ~25 people, NYC+SF hubs, remote US, $200K–$350K base + equity, Series A led by NEA with Salesforce Ventures + YC. Per the cold-inbound rule, diligence was done first and NO reply was sent — flagged to Rui, awaiting his decision.",
-          "2026-12-05 — Diligence (2026-12-05 morning email monitor, web-verified): Centralize founded 2023 by Rachit Kataria (ex-Facebook Shops founding engineer) and Will Wang (ex-Slack Huddles lead); Series A July 2026, $19M total raised (NEA / Salesforce Ventures / YC); the role is listed publicly as 'Founding Machine Learning Engineer' (Wellfound). Customers named: Webflow, Intercom, Brex, ElevenLabs. Assessment: very early-stage (Series A, ~25 people, narrow sales-CRM vertical) vs Rui's Series C–F / high-growth platform target, and level/comp mismatch — founding MLE, base $200–350K, realistic TC well below the ~$500K Senior Staff anchor, equity is early-stage lottery. Recommendation: PASS. No reply sent."
+          "2026-12-05 — Diligence (2026-12-05 morning email monitor, web-verified): Centralize founded 2023 by Rachit Kataria (ex-Facebook Shops founding engineer) and Will Wang (ex-Slack Huddles lead); Series A July 2026, $19M total raised (NEA / Salesforce Ventures / YC); the role is listed publicly as 'Founding Machine Learning Engineer' (Wellfound). Customers named: Webflow, Intercom, Brex, ElevenLabs. Assessment: very early-stage (Series A, ~25 people, narrow sales-CRM vertical) vs Rui's Series C–F / high-growth platform target, and level/comp mismatch — founding MLE, base $200–350K, realistic TC well below the ~$500K Senior Staff anchor, equity is early-stage lottery. Recommendation: PASS. No reply sent.",
+          "2026-12-07 06:12 AM PT — Em sent a SECOND follow-up email (career Gmail; read by the 2026-12-07 morning email monitor) on the Dec 5 Founding MLE pitch. New colour only: an ElevenLabs launch and Decagon signed as customers. No reply sent — the Dec 5 diligence PASS recommendation (Series A, ~$19M raised, $200–350K base, well below the ~$500K Senior Staff target) is unchanged; still awaiting Rui's decision."
         ]
       }
     ],
@@ -1431,6 +1432,10 @@ const COMPANIES = [
       {
         "date": "2026-12-05",
         "text": "Cold inbound: Em Rhodenbaugh (Wellfound Labs) emailed Sat Dec 5, 06:09 AM PT pitching a Founding MLE role at Centralize (relationship-intelligence platform; layered knowledge graphs / ambient agents research arm; ~25 people, remote US, $200–350K base + equity). Diligence: founded 2023 (Rachit Kataria, ex-Facebook Shops; Will Wang, ex-Slack Huddles), Series A Jul 2026, $19M raised (NEA / Salesforce Ventures / YC) — very early-stage, narrow vertical, comp/level well below Rui's ~$500K Senior Staff target. Flagged to Rui with a PASS recommendation; no reply sent."
+      },
+      {
+        "date": "2026-12-07",
+        "text": "Follow-up received: Em Rhodenbaugh emailed again Mon Dec 7, 06:12 AM PT on the Founding MLE pitch (new colour only — ElevenLabs launch, Decagon signed). No reply sent; the Dec 5 PASS recommendation stands, awaiting Rui's decision."
       }
     ],
     "intel": {
@@ -4621,7 +4626,9 @@ const COMPANIES = [
         "history": [
           "2026-12-02 11:26 AM PT — Savion emailed via Workday inviting Rui to additional interviews for Principal MLE (Advanced Threat Protection), JR-024724, and asked for availability (no scheduling link). Rui's calendar-checked availability reply was sent the same day (To sagard@paloaltonetworks.com, verified): Fri Dec 4 1–2 PM; Tue Dec 8 / Wed Dec 9 / Thu Dec 10 10–11 AM or 1–2 PM; Fri Dec 11 10–11 AM PT. Awaiting his scheduling.",
           "2026-12-03 08:26 AM PT — Savion EMAILED (jobs Gmail) confirming he will call Rui TODAY Thu Dec 3 at 3:00 PM PT (the slot Rui proposed Dec 2 evening). Confirmation reply sent 09:29 PT (To sagard@paloaltonetworks.com, verified); calendar event created 15:00-15:30 PT. The ~4h Santa Clara onsite date is to be settled on this call, not yet booked.",
-          "2026-12-03 09:44 AM PT — Savion EMAILED moving today's call to 3:30 PM PT ('Actually, I'll give you a call at 3:30pm today. Apologies.'). Confirmation reply sent 13:42 PT (To verified); calendar event moved to 15:30-16:00 PT today. Onsite date still to be settled on this call."
+          "2026-12-03 09:44 AM PT — Savion EMAILED moving today's call to 3:30 PM PT ('Actually, I'll give you a call at 3:30pm today. Apologies.'). Confirmation reply sent 13:42 PT (To verified); calendar event moved to 15:30-16:00 PT today. Onsite date still to be settled on this call.",
+          "2026-12-07 10:12 AM PT — Savion EMAILED (jobs Gmail, in-thread; read by the 2026-12-07 follow-up sweep): 'Just following up on our conversation from last week. Are you able to share your availability to come on-site to meet with the team?' — asking for Rui's availability for the ~4h Santa Clara onsite for JR-024724. This supersedes the Dec 6 sweep's planned Dec 7 follow-up nudge (no follow-up was sent or spent).",
+          "2026-12-07 — Rui's side REPLIED (jobs Gmail, verified in the 2026-12-07 midday email monitor's sent record): offered two half-day onsite windows — Wed Dec 9 and Thu Dec 10, 2026, 13:00–17:00 PT, with flexible start times within those afternoons — and asked Savion to pick a date and say what to bring/prepare. Awaiting Savion's confirmation; no calendar event built yet."
         ]
       }
     ],
@@ -4665,6 +4672,10 @@ const COMPANIES = [
       {
         "date": "2026-12-03",
         "text": "PHONE CHAT CONFIRMED + MOVED: Savion Agard emailed Thu Dec 3, 08:26 AM PT confirming a call today at 3:00 PM PT to settle the ~4h Santa Clara onsite date for JR-024724; he then moved it to 3:30 PM PT (09:44 AM PT email). Both confirmations replied to (To verified) and the calendar event was moved to 15:30-16:00 PT. Onsite date not yet set — pending this call."
+      },
+      {
+        "date": "2026-12-07",
+        "text": "ONSITE AVAILABILITY ASKED + OFFERED: Savion Agard emailed Mon Dec 7, 10:12 AM PT asking Rui to share availability to come on-site for JR-024724; Rui's side replied the same day offering Wed Dec 9 and Thu Dec 10, 2026, 13:00–17:00 PT (flexible start within those afternoons) and asked him to pick a date and advise what to bring/prepare. Awaiting his confirmation; no calendar event yet."
       }
     ],
     "intel": {
