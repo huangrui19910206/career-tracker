@@ -1,4 +1,4 @@
-const BUILD_DATE = "Dec 08, 2026";
+const BUILD_DATE = "Dec 09, 2026";
 const COMPANIES = [
   {
     "slug": "airbyte",
@@ -7460,7 +7460,9 @@ const COMPANIES = [
           "2026-12-01 — ACCEPTED Rui's Nov 3 LinkedIn invitation (career-Gmail accept notification 10:53 AM PT; live-verified in the Dec 1 afternoon monitor: Connections 7,952 -> 7,953, Sent 180 -> 179, Recently Added top Romer Rosales Dec 1). Rui's own outbound was already in-thread (Dec 1, 10:49 AM PT: Senior Staff MLE Search Ranking at Coupang, asked about Staff ML roles / referral / hiring-manager pointer, resume ready). No reply from Romer yet; the monitor sent nothing.",
           "2026-12-04 10:31 AM PT — follow-up SENT by the daily sweep (LinkedIn DM, the thread's ONE allowed follow-up; confirmed in-thread). Profile verified live first: VP Engineering R&D - YouTube Recommendations, Santa Clara. Thread held only Rui's Dec 1 10:49 AM PT outbound (Staff ML / YouTube Recommendations, referral / hiring-manager pointer, resume offered), no reply, no prior follow-up. Gist: floated the Dec 1 note back up, asked for a brief chat or a hiring-manager pointer, offered resume. Cold check Dec 7 if still silent.",
           "2026-12-05 07:21 PM PT — Romer REPLIED (LinkedIn, first reply; read in full by the 2026-12-06 morning monitor, sender verified as Romer himself): 'HI Rui, thanks for your interest. We have several likely relevant openings. Do you know how to find them in our careers website?' This answers the Dec 4 follow-up; the Dec 7 cold check is superseded.",
-          "2026-12-06 09:47 AM PT — reply SENT (LinkedIn, verified in-thread with delivered checkmark): confirmed Rui can find the openings on the Google/YouTube careers site, asked Romer for a pointer to the specific YouTube Recommendations Staff MLE (search / ranking / discovery) openings he had in mind, and offered to share his resume (not attached — not asked). No comp or work-auth statements. Ball is now in Romer's court."
+          "2026-12-06 09:47 AM PT — reply SENT (LinkedIn, verified in-thread with delivered checkmark): confirmed Rui can find the openings on the Google/YouTube careers site, asked Romer for a pointer to the specific YouTube Recommendations Staff MLE (search / ranking / discovery) openings he had in mind, and offered to share his resume (not attached — not asked). No comp or work-auth statements. Ball is now in Romer's court.",
+          "2026-12-07 06:36 PM PT — Romer REPLIED (LinkedIn, sender verified; read in full by the 2026-12-08 morning monitor): 'Look for machine learning engineer. YouTube discovery.' — answering Rui's Dec 6 ask for a specific req/HM pointer by pointing him to the Machine Learning Engineer roles under YouTube Discovery.",
+          "2026-12-08 09:44 AM PT — reply SENT by the LinkedIn monitor (verified 'Message sent successfully', in-thread): thanked Romer, said Rui will look for the Machine Learning Engineer roles under YouTube Discovery (ideally Staff level given his Senior Staff Search Ranking scope at Coupang), asked for a specific req or hiring-manager pointer if he has one, and offered to share his resume. No resume attached (not asked), no comp mentioned."
         ]
       },
       {
@@ -7606,6 +7608,14 @@ const COMPANIES = [
       {
         "date": "2026-12-06",
         "text": "Reply SENT to Romer Rosales Sun Dec 6, 09:47 AM PT (LinkedIn, verified in-thread): confirmed Rui can find Google/YouTube careers openings, asked for a pointer to the specific Recommendations Staff MLE (search/ranking/discovery) openings Romer had in mind, offered resume (not attached — not asked). No comp / work-auth statements. Awaiting Romer's pointer."
+      },
+      {
+        "date": "2026-12-07",
+        "text": "Romer Rosales REPLIED Mon Dec 7, 6:36 PM PT (LinkedIn, sender verified): 'Look for machine learning engineer. YouTube discovery.' — pointing Rui to the Machine Learning Engineer roles under YouTube Discovery, in answer to Rui's Dec 6 ask for a specific pointer."
+      },
+      {
+        "date": "2026-12-08",
+        "text": "Reply SENT to Romer Rosales Tue Dec 8, 09:44 AM PT (LinkedIn monitor, verified in-thread): Rui will look for YouTube Discovery Machine Learning Engineer roles (ideally Staff level), asked for a specific req / hiring-manager pointer, offered resume (not attached — not asked). Awaiting Romer's pointer."
       }
     ],
     "intel": {
