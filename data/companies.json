@@ -2122,7 +2122,8 @@
           "2026-11-30 — marked COLD per one-max rule by the daily follow-up sweep: the thread's ONE post-intro email follow-up was sent 2026-11-23 (career Gmail, in-thread; intro call held Tue Nov 17, Models Engineering); the only reply was her OOO auto-reply (OOO Nov 23–27). Cold check was deferred Nov 26–29 for the OOO and fell due today; verified still silent 2026-11-30 (career Gmail search after 2026-11-22 returns only the Nov 23 follow-up + OOO auto-reply; jobs Gmail Sierra search empty; live LinkedIn thread read 10:29–10:34 AM PT holds only Rui's Nov 12 intro, no reply, no Seen). Nothing sent to her today. Sierra needs a fresh recruiter line.",
           "2026-11-30 11:06 AM PT — REVIVED the same day (supersedes the morning's cold mark): Stephanie EMAILED (career Gmail, id 1a22de761ee170b7, 'Sierra Next Steps - Models team') that the Models team decided to advance Rui to a Systems Design interview and asked if he was still interested; a Sierra Recruiting Ashby application-request arrived the same minute (id 1a22dd9f2cb6a518). Reply SENT 2026-11-30 11:43 AM PT (id 1a22dfc15203113c) confirming interest and proposing Dec 3 / Dec 4 / Dec 10 / Dec 14, 2026 at 10:00–11:00 AM PT. The Ashby application/information form was submitted the same day (Software Engineer, Platform — Platform Engineering, SF on-site; standard answers + v6 resume; no confirmation number shown). Awaiting Stephanie's date confirmation — no calendar event yet.",
           "2026-12-01 — Systems Design interview BOOKED for Fri Dec 4, 2026, 10:00–11:00 AM PT on Zoom with Pedram Razavi (Models team), from Rui's Nov 30 proposals. Full-context calendar event created; Rui's confirmation reply was sent reply-all to Stephanie and Christian Oh.",
-          "2026-12-04 — cc'd on the no-show chase email to Christian Oh about the Dec 4 Systems Design round; Christian replied 11:22 AM PT suggesting Rui and Pedram did connect, and Rui confirmed 11:26 AM PT 'Yes, we are all set.' Loop closed."
+          "2026-12-04 — cc'd on the no-show chase email to Christian Oh about the Dec 4 Systems Design round; Christian replied 11:22 AM PT suggesting Rui and Pedram did connect, and Rui confirmed 11:26 AM PT 'Yes, we are all set.' Loop closed.",
+          "2026-12-08 04:12 PM PT — Stephanie EMAILED (jobs Gmail; read by the 2026-12-08 evening email monitor): after the Dec 4 ML Systems Design interview, Sierra decided not to move forward — the interview did not demonstrate the level of technical depth they are looking for. REJECTION; line CLOSED. No reply sent (substantive; Rui's call)."
         ]
       },
       {
@@ -2248,6 +2249,10 @@
       {
         "date": "2026-12-04",
         "text": "Systems Design round with Pedram Razavi (Models team, 10:00-11:00 AM PT, Zoom) — conflicting accounts resolved as COMPLETED: Rui first reported a no-show and a chase email went to Christian Oh (cc Eleni/Stephanie) offering Dec 10/14 reschedules; Christian replied 11:22 AM PT that Pedram thought they connected, and Rui replied 11:26 AM PT 'Yes, we are all set.' Loop closed, no further follow-up."
+      },
+      {
+        "date": "2026-12-08",
+        "text": "REJECTED / CLOSED: Stephanie Pavlov emailed Tue Dec 8, 4:12 PM PT — after the Dec 4 ML Systems Design round with Pedram Razavi, Sierra will not move forward, citing technical depth. No reply sent. Line closed. This settles the earlier Dec 4 no-show dispute: the round did happen and the outcome is a rejection."
       }
     ],
     "intel": {
@@ -6508,7 +6513,8 @@
         "history": [
           "2026-12-01 — Eric sent the Rooster scheduling link for the 45-min Frank Yang HM chat; Rui submitted availability for Dec 3, 4, 8, 9, 10 at 1:00–3:00 PM PT (Dec 2 blocked by the portal). Rooster 'selected times' auto-confirmation received Dec 1, 19:59 PT.",
           "2026-12-02 05:31 AM PT — Eric emailed that he is coordinating with Frank Yang and expects to send the confirmation later today.",
-          "2026-12-02 09:32 AM PT — Eric CONFIRMED the HM chat: Tue Dec 8, 2026, 2:00–2:45 PM PT with Frank Yang, Google Meet (hwe-ryqy-sqa). Full-context calendar event created; confirmation/thank-you reply sent to Eric (To header verified)."
+          "2026-12-02 09:32 AM PT — Eric CONFIRMED the HM chat: Tue Dec 8, 2026, 2:00–2:45 PM PT with Frank Yang, Google Meet (hwe-ryqy-sqa). Full-context calendar event created; confirmation/thank-you reply sent to Eric (To header verified).",
+          "2026-12-08 04:19 PM PT — Eric EMAILED (jobs Gmail; read by the 2026-12-08 evening email monitor) asking to reschedule, with a Rooster availability link; the email subject says 'Virtual Onsite' for the Senior Staff MLE (Search/Recs/Ads) role, JR5795. It is unclear whether this reschedules the Frank Yang HM chat scheduled for Tue Dec 8, 2:00–2:45 PM PT (whose outcome is not in evidence) or schedules a next-stage virtual onsite. No reply sent and Rooster availability NOT submitted — flagged to Rui, awaiting his word. As of the Dec 9 morning and midday email monitors there was no new Etsy mail."
         ]
       },
       {
@@ -6559,6 +6565,10 @@
       {
         "date": "2026-12-02",
         "text": "HM CHAT CONFIRMED: Eric Jones emailed Wed Dec 2, 09:32 AM PT — 45-min hiring-manager chat with Frank Yang (VP Eng, ML) set for Tue Dec 8, 2026, 2:00–2:45 PM PT, Google Meet (hwe-ryqy-sqa), JR5795. No calendar conflict; full-context calendar event created and a confirmation reply sent to Eric."
+      },
+      {
+        "date": "2026-12-08",
+        "text": "RESCHEDULE REQUEST: Eric Jones emailed Tue Dec 8, 4:19 PM PT asking Rui to submit new availability via a Rooster link; subject says 'Virtual Onsite' (JR5795), so it is unclear whether this moves the Dec 8 Frank Yang HM chat or schedules a next-stage virtual onsite. The Dec 8 HM chat's outcome is not in evidence. No reply sent, Rooster NOT submitted — awaiting Rui's word (still pending through the Dec 9 midday monitor, no new Etsy mail)."
       }
     ],
     "intel": {
@@ -7256,7 +7266,11 @@
           "2026-12-03 08:26 AM PT — Savion EMAILED (jobs Gmail) confirming he will call Rui TODAY Thu Dec 3 at 3:00 PM PT (the slot Rui proposed Dec 2 evening). Confirmation reply sent 09:29 PT (To sagard@paloaltonetworks.com, verified); calendar event created 15:00-15:30 PT. The ~4h Santa Clara onsite date is to be settled on this call, not yet booked.",
           "2026-12-03 09:44 AM PT — Savion EMAILED moving today's call to 3:30 PM PT ('Actually, I'll give you a call at 3:30pm today. Apologies.'). Confirmation reply sent 13:42 PT (To verified); calendar event moved to 15:30-16:00 PT today. Onsite date still to be settled on this call.",
           "2026-12-07 10:12 AM PT — Savion EMAILED (jobs Gmail, in-thread; read by the 2026-12-07 follow-up sweep): 'Just following up on our conversation from last week. Are you able to share your availability to come on-site to meet with the team?' — asking for Rui's availability for the ~4h Santa Clara onsite for JR-024724. This supersedes the Dec 6 sweep's planned Dec 7 follow-up nudge (no follow-up was sent or spent).",
-          "2026-12-07 — Rui's side REPLIED (jobs Gmail, verified in the 2026-12-07 midday email monitor's sent record): offered two half-day onsite windows — Wed Dec 9 and Thu Dec 10, 2026, 13:00–17:00 PT, with flexible start times within those afternoons — and asked Savion to pick a date and say what to bring/prepare. Awaiting Savion's confirmation; no calendar event built yet."
+          "2026-12-07 — Rui's side REPLIED (jobs Gmail, verified in the 2026-12-07 midday email monitor's sent record): offered two half-day onsite windows — Wed Dec 9 and Thu Dec 10, 2026, 13:00–17:00 PT, with flexible start times within those afternoons — and asked Savion to pick a date and say what to bring/prepare. Awaiting Savion's confirmation; no calendar event built yet.",
+          "2026-12-08 04:35 PM PT — Savion EMAILED (jobs Gmail; read by the 2026-12-08 evening email monitor): the team is not available Wed Dec 9 / Thu Dec 10 for the JR-024724 onsite; asked whether Rui is free Fri Dec 11 or Mon Dec 14. Reply SENT ~7:44 PM PT the same evening (To verified sagard@paloaltonetworks.com): Fri Dec 11 does not fit (Google interviews that afternoon), Mon Dec 14, 1:00–5:00 PM PT Santa Clara onsite works with a flexible start; other afternoons the following week offered as fallback. No calendar event until he confirms.",
+          "2026-12-09 07:04 AM PT — Savion EMAILED (jobs Gmail; read by the 2026-12-09 morning email monitor): 'Monday of next week works for the team.' — Mon Dec 14 onsite confirmed in principle; no exact start time, panel or arrival details yet. Reply SENT 09:29 AM PT (To verified): confirmed Mon Dec 14, 1:00–5:00 PM PT, Santa Clara, start flexible; asked for the detailed schedule, interviewers/session topics, check-in/parking and anything to bring/prepare. No calendar event yet — awaiting the detailed schedule.",
+          "2026-12-09 09:44 AM PT — Savion EMAILED (jobs Gmail; read by the 2026-12-09 midday email monitor): detailed interview information is coming later today; the panel is being finalized based on the date.",
+          "2026-12-09 10:03 AM PT — Savion EMAILED: 'the 14th is locked in. Can you come instead at 12:30? This will be from 12:30 to 5.' — start moved to 12:30–5:00 PM PT, Mon Dec 14, Santa Clara. Calendar checked (Dec 14 daytime empty, no conflict). Reply SENT ~1:43 PM PT (To verified): confirmed 12:30 arrival through 5:00 PM; will watch for the detailed schedule / check-in info; asked for anything to bring/prepare. No calendar event yet — build it, plus the prep page, when the detailed schedule lands."
         ]
       }
     ],
@@ -7304,6 +7318,14 @@
       {
         "date": "2026-12-07",
         "text": "ONSITE AVAILABILITY ASKED + OFFERED: Savion Agard emailed Mon Dec 7, 10:12 AM PT asking Rui to share availability to come on-site for JR-024724; Rui's side replied the same day offering Wed Dec 9 and Thu Dec 10, 2026, 13:00–17:00 PT (flexible start within those afternoons) and asked him to pick a date and advise what to bring/prepare. Awaiting his confirmation; no calendar event yet."
+      },
+      {
+        "date": "2026-12-08",
+        "text": "ONSITE DATE NEGOTIATION: Savion Agard emailed Tue Dec 8, 4:35 PM PT — the team is unavailable Dec 9/10; asked about Fri Dec 11 or Mon Dec 14. Reply sent ~7:44 PM PT: Friday does not fit (Google interviews), Mon Dec 14, 1:00–5:00 PM PT Santa Clara works, start flexible. Awaiting his confirmation; no calendar event yet."
+      },
+      {
+        "date": "2026-12-09",
+        "text": "ONSITE CONFIRMED + START MOVED: Savion Agard emailed Wed Dec 9, 07:04 AM PT that Monday Dec 14 works for the team; reply sent 09:29 AM PT confirming 1:00–5:00 PM PT Santa Clara and asking for the detailed schedule. Savion then emailed 09:44 AM PT (details coming later today, panel being finalized) and 10:03 AM PT locking Dec 14 with a 12:30 PM start (12:30–5:00 PM PT). Reply sent ~1:43 PM PT confirming 12:30–5:00 PM. Calendar event and prep page to be built when the detailed schedule arrives."
       }
     ],
     "intel": {
@@ -7333,6 +7355,13 @@
         "title": "Phone chat with Savion Agard (onsite scheduling) — CONFIRMED, moved from 3:00 PM",
         "people": "Savion Agard (Recruiter, Palo Alto Networks)",
         "notes": "Phone — Savion calls Rui. Confirmed by Savion's email Thu Dec 3, 08:26 AM PT for 3:00 PM, then moved by his 09:44 AM PT email to 3:30-4:00 PM PT; Rui confirmed both times (replies verified) and the calendar event was moved to 15:30-16:00 PT. Purpose: settle the date for the ~4h in-person onsite in Santa Clara for Principal MLE Advanced Threat Protection (JR-024724). Onsite date not yet booked."
+      },
+      {
+        "date": "2026-12-14",
+        "time": "12:30–5:00 PM PT",
+        "title": "Onsite interview — CONFIRMED (detailed schedule pending)",
+        "people": "Savion Agard (coordinator); panel TBD",
+        "notes": "Santa Clara onsite for Principal MLE, Advanced Threat Protection, JR-024724. Date locked by Savion Agard Dec 9 (07:04 AM PT 'Monday works'; 10:03 AM PT start moved from 1:00 PM to 12:30 PM, ending 5:00 PM). Rui's side confirmed both times (09:29 AM and ~1:43 PM PT replies, To verified). Detailed schedule, interviewers, check-in/parking still to come later Dec 9 per Savion; no calendar event built yet as of the Dec 9 midday monitor — build event + prep page when it lands."
       }
     ]
   },
@@ -7464,7 +7493,8 @@
         "history": [
           "2026-11-19 01:16 PM PT — cold INBOUND email (career Gmail, id 1a1f5ab1f5c8d2ba; read in full by the 2026-11-19 midday email monitor): Staff MLE, Discovery team — own the personalization domain (homepage feed, add-next recommendations, search personalization, custom embeddings), set roadmap, own training→monitoring lifecycle, define evals. Remote-first US/Canada. Asked for a 15-min conversation. JD: Greenhouse job 6211274004 (linked in email). Sender verified legitimate (Senior Technical Recruiter at Babylist; the JD states official outreach only comes from @babylist.com). Diligence done first (cold-inbound + comp-first rules); NO reply sent, NO call booked — awaiting Rui.",
           "2026-11-19 01:52 PM PT — PASSED by Rui Thu Nov 19, 13:52 PT: Rui replied 'pass' for both the Babylist and Ethos cold inbounds. Line CLOSED as a pass; no rejection letter was sent (a cold pitch is treated as passed by not replying; a polite decline can be sent later if Rui asks).",
-          "2026-11-25 01:10 PM PT — Follow-up Wed Nov 25, 1:10 PM PT (career Gmail, id 1a2148b6e4dcb158; read by the 2026-11-25 midday email monitor) on the Staff MLE personalization thread: added day-to-day detail — domain-specific embeddings from raw data, Rails monolith / MySQL, Claude Code / Devin / SageMaker / MLflow — and asked if Rui wants to hear more. NO reply sent: Rui passed Babylist on 2026-11-19 (comp target cash ~$280–349K, well below the ~$500K anchor; narrow vertical) and the pass was by not replying — line remains closed."
+          "2026-11-25 01:10 PM PT — Follow-up Wed Nov 25, 1:10 PM PT (career Gmail, id 1a2148b6e4dcb158; read by the 2026-11-25 midday email monitor) on the Staff MLE personalization thread: added day-to-day detail — domain-specific embeddings from raw data, Rails monolith / MySQL, Claude Code / Devin / SageMaker / MLflow — and asked if Rui wants to hear more. NO reply sent: Rui passed Babylist on 2026-11-19 (comp target cash ~$280–349K, well below the ~$500K anchor; narrow vertical) and the pass was by not replying — line remains closed.",
+          "2026-12-09 09:40 AM PT — Tiffany EMAILED (career Gmail; read by the 2026-12-09 midday email monitor) a fourth and final follow-up ('this is my last note') on the Staff MLE personalization role. No reply sent: Rui passed Babylist on 2026-11-19 after diligence (target cash ~$280–349K vs the ~$500K anchor; narrow vertical). The recruiter has now closed her own outreach sequence; line remains closed as a pass."
         ]
       }
     ],
@@ -7480,6 +7510,10 @@
       {
         "date": "2026-11-25",
         "text": "Tiffany Saria followed up Wed Nov 25, 1:10 PM PT with day-to-day detail on the Staff MLE personalization role (domain-specific embeddings, Rails/MySQL, SageMaker/MLflow) and asked if Rui wants to hear more. No reply sent — Rui passed Babylist on Nov 19 and the line remains closed."
+      },
+      {
+        "date": "2026-12-09",
+        "text": "Recruiter sequence closed: Tiffany Saria emailed Wed Dec 9, 09:40 AM PT with her fourth and final follow-up on the Staff MLE personalization role. No reply sent — Rui passed Babylist on Nov 19 (comp well below his anchor; narrow vertical), and the pass stands."
       }
     ],
     "intel": {
