@@ -6520,7 +6520,8 @@
           "2026-12-10 ~10:04 AM PT — Reply SENT (jobs Gmail, To Eric Jones, Cc Natasha Kelleher; verified SENT): confirmed strong continued interest, politely clarified the Dec 8 reschedule was initiated by Etsy's own Dec 8 email so Rui understood the slot was off and did not join (did not concede the 'wasn't able to connect' framing), and offered Thu Dec 10 / Tue Dec 15 / Wed Dec 16 / Thu Dec 17 at 13:00–14:00 PT.",
           "2026-12-10 12:21 PM PT — Eric EMAILED (jobs Gmail; read by the 2026-12-10 midday email monitor): Google Meet confirmation for Thu Dec 17, 2026, 13:00–13:45 PT with Frank Yang (VP Eng, ML), Meet https://meet.google.com/fmb-fqzn-usy — booked off the 10:04 reply.",
           "2026-12-10 12:32 PM PT — Eric EMAILED (reply thread, Cc Natasha Kelleher): thanked Rui for the clarification, said he is 'not entirely sure what happened or whether an email was inadvertently sent on my behalf'; Dec 17 no longer works (something came up on Frank's EA's end); proposed Fri Dec 18: 09:45–10:30 AM PT, or 1:00 PM PT or later (preferred).",
-          "2026-12-10 — Rui accepted Fri Dec 18, 13:00–13:45 PT. Acceptance reply SENT (To Eric Jones, Cc Natasha Kelleher): accepted Fri Dec 18, 13:00 PT. Rooster availability form filled with Dec 18, 13:00 only. Awaiting Etsy's formal invite before a calendar event is built."
+          "2026-12-10 — Rui accepted Fri Dec 18, 13:00–13:45 PT. Acceptance reply SENT (To Eric Jones, Cc Natasha Kelleher): accepted Fri Dec 18, 13:00 PT. Rooster availability form filled with Dec 18, 13:00 only. Awaiting Etsy's formal invite before a calendar event is built.",
+          "2026-12-11 07:22 AM PT — Eric EMAILED (jobs Gmail; read by the 2026-12-11 morning email monitor): formal Google Meet confirmation for Fri Dec 18, 2026, 1:00–1:45 PM PT with Frank Yang (VP Eng, ML) for Senior Staff MLE JR5795 — NEW Meet link https://meet.google.com/owr-axyb-ijh (replaces the withdrawn Dec 17 link fmb-fqzn-usy), phone +1 484-268-2554 PIN 320391421, JD attached. Invite policy: camera on, no generative AI for real-time responses; Frank may ask verbal consent for Gemini note-taking (declinable/withdrawable, no candidacy effect). Calendar event created (primary, id aqh3ifltn9fm2smm56g462kf4o, full context + company brief + talking points); Dec 18 12:00–15:00 checked free, no duplicate. No reply needed."
         ]
       },
       {
@@ -6583,6 +6584,10 @@
       {
         "date": "2026-12-10",
         "text": "DEC 17 BOOKED THEN WITHDRAWN; DEC 18 ACCEPTED: Eric confirmed Thu Dec 17, 13:00–13:45 PT with Frank Yang at 12:21 PM PT, then withdrew it at 12:32 PM PT (Frank's EA conflict) and proposed Fri Dec 18 (09:45–10:30 or 13:00+, preferred 13:00). Rui accepted Fri Dec 18, 13:00–13:45 PT; acceptance reply sent to Eric (Cc Natasha) and Rooster filled with Dec 18, 13:00 only. Awaiting the formal invite; no calendar event yet."
+      },
+      {
+        "date": "2026-12-11",
+        "text": "FORMAL INVITE ARRIVED: Eric Jones emailed Fri Dec 11, 07:22 AM PT — Fri Dec 18, 2026, 1:00–1:45 PM PT HM interview with Frank Yang (VP Eng, ML) confirmed, Google Meet https://meet.google.com/owr-axyb-ijh (replaces withdrawn Dec 17 link), phone +1 484-268-2554 PIN 320391421. Calendar event created (aqh3ifltn9fm2smm56g462kf4o) with full context, company brief and talking points. No reply needed."
       }
     ],
     "intel": {
@@ -6617,9 +6622,9 @@
       {
         "date": "2026-12-18",
         "time": "1:00–1:45 PM PT",
-        "title": "Hiring Manager chat — ACCEPTED (formal invite pending)",
+        "title": "Hiring Manager interview — CONFIRMED (formal invite received)",
         "people": "Frank Yang (VP Eng, ML); coordinator Eric Jones; Talent Partner Natasha Kelleher",
-        "notes": "Accepted by Rui Dec 10 after Etsy withdrew the Dec 17, 13:00–13:45 PT confirmation the same day (Frank's EA conflict; Eric emails 12:21 + 12:32 PM PT). Acceptance reply sent to Eric Jones, Cc Natasha Kelleher; Rooster filled with Dec 18, 13:00 only. Formal invite / Meet link still awaited — build the calendar event when it arrives. Role: Senior Staff MLE JR5795 (Search/Recs/Ads)."
+        "notes": "Google Meet https://meet.google.com/owr-axyb-ijh, phone +1 484-268-2554 PIN 320391421 — formal invite received Fri Dec 11, 07:22 AM PT from Eric Jones (jobs Gmail), replacing the withdrawn Dec 17 link fmb-fqzn-usy. Calendar event aqh3ifltn9fm2smm56g462kf4o created Dec 11 with full context, company brief, talking points and questions to ask. Policy in invite: camera on; no generative AI for real-time responses; Frank may ask verbal consent for Gemini note-taking (declinable/withdrawable). Role: Senior Staff MLE JR5795 (Search/Recs/Ads)."
       }
     ]
   },
@@ -6711,7 +6716,8 @@
           "2026-11-16 2:56 PM PT — Application SUBMITTED Mon Nov 16, 2:56 PM PT (Google Careers, life account): Staff Applied ML Software Engineer, Recommendations, YouTube – San Bruno, via Kyle's sourced invitation; Careers page shows 'Submitted Nov 16' and the same role cannot be reapplied to for 90 days; application id 32bb75a2-bc95-4baa-b7b4-1c82d2151140. v6 resume newly uploaded (old profile resume deleted); Meta role location filled with the company address Menlo Park, CA at Rui's direction (form field only); all six minimum qualifications answered Yes; standard answers / EEO per archive. The form had no comp, essay, reference or referrer fields. AFTER submission, per Rui's set order ('applied 了再回'), the references reply was SENT and verified in Sent: named Yunsong Guo (Director of Engineering, Search @ Google; LinkedIn https://www.linkedin.com/in/yunsong-guo-3155b741/; Pinterest overlap 2014–2020) as Rui's Google reference. A further email to Kyle (sent + verified) asked for Phase 1 in the second week of December (Dec 7–11), prep after Thanksgiving, technical rounds at 10:00 AM PT — awaiting Kyle. Phase 1 per Kyle's outline: 60-min ML recommendation-system architecture + 45-min Technical Leadership, virtual. GHA: Rui passed the Google Hiring Assessment on 2026-09-10 (valid 24 months, to ≈ Sep 2028); when Kyle asked at 15:10 PT whether a GHA invite had arrived, a reply was SENT (≈ 15:37 PT, verified in Sent) explaining the prior pass and asking him to confirm it is on file.",
           "2026-11-17 08:10 AM PT — Google Interview Scheduling Team EMAILED Tue Nov 17, 08:10 AM PT (life Gmail, id 1a1ea461dd6a4cd5): 'We need more information to schedule your Google interviews' (Staff Applied ML SWE, Recommendations). At Rui's direction ('sign it and keep going'), the candidate portal was checked 08:16–08:20 PT: it showed only ONE item under Documents needed — the DocuSign NDA (Employment Application NON-DISCLOSURE AGREEMENT, US NDA.pdf); no Employment Application or Interview Availability form had appeared. The NDA was SIGNED to completion the same morning (initials RH + signature Rui Huang; DocuSign signing_complete; forms page Completed; dashboard status changed to 'Availability submitted'). IMPORTANT: that dashboard label is only Google's post-NDA status — Rui's Dec 7–11 / technical rounds 10:00 AM PT availability was NOT submitted through any portal form, because no such form appeared after signing. Next step is waiting for a coordinator/recruiter to collect times; the Dec 7–11 + 10:00 AM PT preference was already told to Kyle in the Nov 16 email.",
           "2026-11-18 — Coordinator Sobha Hamsitha Kalavakolanu (cc Kyle) collected Phase 1 availability Nov 17–18: her Nov 17, 14:03 PT request was answered Nov 18, 09:32 AM PT (Dec 7–11 at 10:00 AM PT, Dec 14–15 backups), she acknowledged Nov 18, 13:11 PT, and the proposal was then shifted Nov 18 afternoon to Dec 8–11 at 10:00 AM PT (Dec 7 withdrawn for the Applied Intuition onsite; Dec 14–15 backups unchanged). Still PROPOSED, not booked. See Sobha's contact entry for the full thread.",
-          "2026-11-27 — LinkedIn status clarified by the Nov 27 monitors (morning 09:42–09:46 PT + afternoon 16:42–16:43 PT): Kyle is a pending Received LinkedIn invitation only — NO message thread and no invitation note visible (LinkedIn email reminder Fri Nov 27, 08:53 AM PT, career Gmail). His LinkedIn profile (linkedin.com/in/kylerichey/) lists him as Sr Recruiter, YouTube Engineering & Leadership, Google, Seattle, and says he hires engineering Managers / Sr Managers / Directors. NO accept/ignore/message taken — pending Rui's decision. The active YouTube line remains the email thread with Kyle + coordinator Sobha, with Phase 1 confirmed for Fri Dec 11, 2026."
+          "2026-11-27 — LinkedIn status clarified by the Nov 27 monitors (morning 09:42–09:46 PT + afternoon 16:42–16:43 PT): Kyle is a pending Received LinkedIn invitation only — NO message thread and no invitation note visible (LinkedIn email reminder Fri Nov 27, 08:53 AM PT, career Gmail). His LinkedIn profile (linkedin.com/in/kylerichey/) lists him as Sr Recruiter, YouTube Engineering & Leadership, Google, Seattle, and says he hires engineering Managers / Sr Managers / Directors. NO accept/ignore/message taken — pending Rui's decision. The active YouTube line remains the email thread with Kyle + coordinator Sobha, with Phase 1 confirmed for Fri Dec 11, 2026.",
+          "2026-12-11 — Both Google/YouTube Phase 1 sessions HELD Fri Dec 11, 2026 (Interview 1, 1:00–1:45 PM PT; Interview 2, 2:30–3:30 PM PT, ML Recommendations Architecture; both Google Meet, coordinator Sobha Kalavakolanu). Rui reported feeling good about both. A thank-you email was sent that evening in Sobha's confirmation thread, Cc Kyle Richey. Awaiting Kyle's Phase 1 result / next steps."
         ]
       },
       {
@@ -6827,6 +6833,10 @@
       {
         "date": "2026-12-08",
         "text": "Reply SENT to Romer Rosales Tue Dec 8, 09:44 AM PT (LinkedIn monitor, verified in-thread): Rui will look for YouTube Discovery Machine Learning Engineer roles (ideally Staff level), asked for a specific req / hiring-manager pointer, offered resume (not attached — not asked). Awaiting Romer's pointer."
+      },
+      {
+        "date": "2026-12-11",
+        "text": "PHASE 1 HELD: Both Google/YouTube Phase 1 sessions held Fri Dec 11, 2026 — Interview 1, 1:00–1:45 PM PT and Interview 2, 2:30–3:30 PM PT (ML Recommendations Architecture), Google Meet, coordinator Sobha Kalavakolanu, recruiter Kyle Richey. Rui felt good about both. Thank-you email sent that evening in Sobha's thread, Cc Kyle. Awaiting Phase 1 result."
       }
     ],
     "intel": {
@@ -6846,16 +6856,16 @@
       {
         "date": "2026-12-11",
         "time": "1:00–1:45 PM PT",
-        "title": "Phase 1 Interview 1 — CONFIRMED",
+        "title": "Phase 1 Interview 1 — HELD",
         "people": "Interviewer not yet named; coordinator Sobha Hamsitha Kalavakolanu (cc Kyle Richey)",
-        "notes": "Google Meet https://meet.google.com/sbs-esce-aep — scheduled by Sobha's Fri Nov 20, 12:43 PM PT email; Reply-All confirmation sent 1:43 PM PT. Calendar event qikrcvr8a5umc3btv96es31alg (CONFIRMED). Round type not stated. Prep page: https://interview.huangrui.dev/#/google-youtube."
+        "notes": "Google Meet https://meet.google.com/sbs-esce-aep — scheduled by Sobha's Fri Nov 20, 12:43 PM PT email; Reply-All confirmation sent 1:43 PM PT. Calendar event qikrcvr8a5umc3btv96es31alg (CONFIRMED). Round type not stated. Prep page: https://interview.huangrui.dev/#/google-youtube. HELD as booked Fri Dec 11, 2026; thank-you sent that evening (Sobha thread, Cc Kyle Richey); awaiting Phase 1 result."
       },
       {
         "date": "2026-12-11",
         "time": "2:30–3:30 PM PT",
-        "title": "Phase 1 Interview 2 — CONFIRMED",
+        "title": "Phase 1 Interview 2 — HELD",
         "people": "Interviewer not yet named; coordinator Sobha Hamsitha Kalavakolanu (cc Kyle Richey)",
-        "notes": "Google Meet https://meet.google.com/ydc-aohp-wdy, with a shared interview doc linked in Sobha's scheduling email — scheduled Fri Nov 20, 12:43 PM PT; Reply-All confirmation sent 1:43 PM PT. Calendar event q59ssunn3s84kff699b7gsbr0c (CONFIRMED). Round type not stated. Prep page: https://interview.huangrui.dev/#/google-youtube."
+        "notes": "Google Meet https://meet.google.com/ydc-aohp-wdy, with a shared interview doc linked in Sobha's scheduling email — scheduled Fri Nov 20, 12:43 PM PT; Reply-All confirmation sent 1:43 PM PT. Calendar event q59ssunn3s84kff699b7gsbr0c (CONFIRMED). Round type not stated. Prep page: https://interview.huangrui.dev/#/google-youtube. HELD as booked Fri Dec 11, 2026; thank-you sent that evening (Sobha thread, Cc Kyle Richey); awaiting Phase 1 result."
       }
     ]
   },
@@ -7713,6 +7723,43 @@
       "comp": "Recruiter-stated in the pitch (2026-12-05): $200K–$350K base + equity for the Founding MLE role. Realistic TC well below Rui's ~$500K Senior Staff target.",
       "notes": [
         "Diligence 2026-12-05: Centralize, founded 2023, relationship-intelligence platform for enterprise revenue teams; founders Rachit Kataria (ex-Facebook Shops founding engineer) and Will Wang (ex-Slack Huddles lead); Series A July 2026, $19M total raised (NEA / Salesforce Ventures / YC); role listed publicly as 'Founding Machine Learning Engineer' (Wellfound); customers named: Webflow, Intercom, Brex, ElevenLabs."
+      ]
+    },
+    "interviews": []
+  },
+  {
+    "slug": "gravity",
+    "name": "Gravity",
+    "tagline": "AI-conversation advertising network (DSP + SSP + exchange) — Founding ML Engineer inbound via Alexander Chapman",
+    "valuation": null,
+    "valuation_detail": "$38.5M total raised; $30.5M Series A, Aug 2026 (Lightspeed + Committed Capital) — diligence 2026-12-11",
+    "size": null,
+    "location": "San Francisco, CA",
+    "rto": "6 days/week in-person in SF (per inbound pitch)",
+    "status": "researching",
+    "contacts": [
+      {
+        "name": "Dion Zekaj",
+        "role": "Recruiter, Alexander Chapman (agency pitching Gravity)",
+        "linkedin": null,
+        "contact_status": "inbound_pending",
+        "date": "2026-12-11",
+        "history": [
+          "2026-12-11 07:38 AM PT — Cold INBOUND email (career Gmail; read by the 2026-12-11 morning email monitor): pitch 'Own the ad engine behind free AI' for an unnamed company — a founding ML engineer to own the ad engine (retrieval, ranking, pricing, attribution), six days a week in person in SF, comp described only as 'above market base + meaningful founding equity' with no band. Company identified via the $38.5M / Lightspeed + Committed Capital fingerprint as Gravity (trygravity.com). Per the cold-inbound rule, diligence was done first and NO reply was sent — flagged to Rui, awaiting his decision.",
+          "2026-12-11 — Diligence (2026-12-11 morning email monitor): Gravity founded 2025 in SF by Zach Oldham / Leo Martinez; AI-conversation ad network (DSP+SSP+exchange); $30.5M Series A Aug 2026, $38.5M total (Lightspeed + Committed Capital). Tech fit is strong (ads ranking/retrieval matches Rui's Coupang search ranking + Meta recommendations background), but it fails Rui's standing filters: Series A / founded 2025 vs his Series C–F target (early-stage equity treated as lottery), founding-engineer level with no verifiable comp band vs the ~$500K Senior Staff anchor, and a 6-day in-person SF commute. Recommendation: PASS. No reply sent."
+        ]
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-11",
+        "text": "Cold inbound: Dion Zekaj (Alexander Chapman) emailed Fri Dec 11, 07:38 AM PT pitching a founding ML engineer role at an unnamed AI ads company, identified by diligence as Gravity (trygravity.com; $38.5M raised, Lightspeed + Committed Capital). Diligence done first per the cold-inbound rule: strong tech fit but Series A / founded 2025, no verifiable comp band, 6-day in-person SF — recommendation PASS. No reply sent; awaiting Rui's decision."
+      }
+    ],
+    "intel": {
+      "comp": null,
+      "notes": [
+        "Diligence 2026-12-11: Gravity (trygravity.com), founded 2025, SF, founders Zach Oldham / Leo Martinez; $30.5M Series A Aug 2026, $38.5M total raised (Lightspeed + Committed Capital). Role: founding ML engineer owning the ad engine (retrieval, ranking, pricing, attribution); 6 days/week in-person SF; comp only described as 'above market base + meaningful founding equity' — no band, below/unclear vs Rui's ~$500K Senior Staff anchor. Recommendation: pass."
       ]
     },
     "interviews": []
