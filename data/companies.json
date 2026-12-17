@@ -5767,6 +5767,16 @@
           "2026-10-14 — diligenced under Rui's inbound-diligence rule (person, pitch, company); Rui decided 'pass' the same day — no reply, no follow-up; thread closed.",
           "2026-10-19 6:26 AM PT — Eric Cheng (Jobright) sent a FOLLOW-UP pitch by email for Staff Applied AI Engineer at Qualified Health. Backcheck (2026-10-19 email monitor): Qualified Health is real ($125M Series B per MobiHealthNews; the email subject '$155M' is inconsistent with the body), but the sender is Jobright platform mass-outreach, Staff is below Rui's Senior Staff level, and healthcare is a narrow vertical. Recommendation: skip. No reply sent per the inbound-backcheck rule (Rui already passed on this inbound 2026-10-14)."
         ]
+      },
+      {
+        "name": "Pinger Lyu",
+        "role": "Talent Acquisition, Qualified Health",
+        "linkedin": null,
+        "contact_status": "inbound_pending",
+        "date": "2026-12-16",
+        "history": [
+          "2026-12-16 02:20 PM PT — cold INBOUND LinkedIn InMail (2nd-degree, 'Sent by Hiring Assistant'; read by the 2026-12-16 afternoon LinkedIn monitor): Staff+ Applied AI Engineer pitch — healthcare tech, $125M Series B, lead prototype-to-production LLM apps, eval pipelines / workflow orchestration, HIPAA-regulated environments; explicitly asked Rui to send his resume for her review. NO reply sent, NO resume attached — cold inbound, report-only pending diligence + Rui's decision. Note: Qualified Health was already passed/closed by Rui on 2026-10-14 (see Eric Cheng / Dana Leone lines); Pinger is a second direct contact from the same company (Dana Leone was the first)."
+        ]
       }
     ],
     "timeline": [
@@ -5789,6 +5799,10 @@
       {
         "date": "2026-11-08",
         "text": "Follow-up InMail Sun Nov 8, 12:04 PM PT from Dana Leone (Qualified Health): follow-up pitch for Principal Applied AI Engineer — $155M raised in under 2.5 years, 20 customers, 3 pharma partnerships; base $300,000–$350,000 + equity + benefits + 401k + unlimited PTO (stated by her); onsite Tue–Thu in Palo Alto; asked if Rui wants a call. No reply: Qualified Health is a CLOSED line (Rui passed 2026-10-14); logged only."
+      },
+      {
+        "date": "2026-12-16",
+        "text": "New cold inbound Wed Dec 16, 2:20 PM PT: Pinger Lyu (Talent Acquisition, Qualified Health) LinkedIn InMail pitching Staff+ Applied AI Engineer ($125M Series B, LLM apps, eval pipelines, HIPAA) and asking Rui to send his resume. No reply sent, no resume attached — report-only pending Rui. Qualified Health remains paused/closed per Rui's Oct 14 pass; Pinger is a second direct contact after Dana Leone."
       }
     ],
     "intel": {
@@ -7653,7 +7667,8 @@
         "date": "2026-11-25",
         "history": [
           "2026-11-25 03:35 PM PT — cold INBOUND email (career Gmail, id 1a215101b56f28d0; read by the 2026-11-25 evening email monitor): Senior Machine Learning Engineer at Button — own the full ML lifecycle, feature pipelines/store, ranking/recommender systems, AdTech/commerce platform, 100% remote. Base up to $198K + equity, Calendly link offered. Recruiter verified legitimate (Prime Team Partners, Seattle tech staffing est. 2005; Charanya is a Recruiting Manager there, ex-software engineer, 7 yrs at Goldman Sachs). Per the cold-inbound rule, diligence was done first and NO reply was sent — awaiting Rui's decision.",
-          "2026-11-25 — Diligence (2026-11-25 evening email monitor): Button is a mobile commerce optimization / creator & affiliate platform, founded 2013/14, NYC, ~107–123 employees, ~$64.3M raised, last reported valuation ~$226M, PE growth investment from PSG (Jun 2025); 2025 App GMS $2.9B (+91% YoY). Assessment: Senior (not Staff/Senior Staff) title, base ceiling $198K — realistic TC well below Rui's ~$500K Senior Staff target; scale far below his $3B–$30B band; narrow commerce/AdTech vertical, PE-backed. Recommendation: PASS. No reply sent."
+          "2026-11-25 — Diligence (2026-11-25 evening email monitor): Button is a mobile commerce optimization / creator & affiliate platform, founded 2013/14, NYC, ~107–123 employees, ~$64.3M raised, last reported valuation ~$226M, PE growth investment from PSG (Jun 2025); 2025 App GMS $2.9B (+91% YoY). Assessment: Senior (not Staff/Senior Staff) title, base ceiling $198K — realistic TC well below Rui's ~$500K Senior Staff target; scale far below his $3B–$30B band; narrow commerce/AdTech vertical, PE-backed. Recommendation: PASS. No reply sent.",
+          "2026-12-16 10:40 AM PT — Charanya FOLLOWED UP (career Gmail, thread 1a215101b56f28d0; read by the 2026-12-16 midday email monitor): bump on her 2026-11-25 cold pitch for Button Senior Machine Learning Engineer (full ML lifecycle, 100% remote, base up to $198K + equity, Calendly offered). No reply sent (cold-inbound rule). Diligence unchanged: Senior level below Rui's Senior Staff target, comp clearly below the ~$500K anchor — recommendation PASS, awaiting Rui."
         ]
       }
     ],
@@ -7661,6 +7676,10 @@
       {
         "date": "2026-11-25",
         "text": "Cold inbound: Charanya Neelakanthan (Prime Team Partners) emailed Wed Nov 25, 3:35 PM PT pitching a Senior MLE role at Button (full ML lifecycle, ranking/recommender, AdTech/commerce, 100% remote; base up to $198K + equity). Diligence: ~110 people, ~$64.3M raised, ~$226M valuation, PE-backed (PSG, Jun 2025) — well below Rui's $3B–$30B band, with title and comp ceiling well below his ~$500K Senior Staff target. Recommendation PASS; no reply sent, awaiting Rui's decision."
+      },
+      {
+        "date": "2026-12-16",
+        "text": "Follow-up bump Wed Dec 16, 10:40 AM PT from Charanya Neelakanthan (Prime Team Partners, career Gmail) on her Nov 25 Button Senior MLE pitch (100% remote, base up to $198K + equity). No reply sent; diligence unchanged — Senior level and comp well below Rui's Senior Staff / ~$500K target. Recommendation PASS, awaiting Rui."
       }
     ],
     "intel": {
