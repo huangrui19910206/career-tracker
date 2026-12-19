@@ -1,4 +1,4 @@
-const BUILD_DATE = "Dec 18, 2026";
+const BUILD_DATE = "Dec 19, 2026";
 const COMPANIES = [
   {
     "slug": "airbyte",
@@ -2172,7 +2172,8 @@ const COMPANIES = [
           "2026-11-20 08:15 AM PT — ADVANCED Fri Nov 20, 8:15 AM PT: Natasha EMAILED (jobs Gmail, id 1a1f9be3e5b5a2e8, 'Next Steps'; read in full by the 2026-11-20 morning email monitor) that Frank Yang reviewed the Nov 19 intro and would love to move Rui forward. First step: formally apply via Workday for Senior Staff Machine Learning Engineer JR5795 and let her know once done; then a recruiting coordinator schedules a 45-min hiring-manager chat with Frank Yang. Her prep note: Frank focuses on depth in search / recommendations / retrieval and on examples of executing at Senior Staff level now. No reply sent and no application submitted — a formal application needs Rui's explicit go per role; flagged to him (v6 resume + standard answers ready).",
           "2026-12-01 08:23 AM PT — Natasha followed up by email asking whether Rui is still interested in JR5795. The Workday application for Senior Staff MLE JR5795 was SUBMITTED later that day (~11:56 AM PT, jobs-email Google sign-in; candidate account verified: Status 'In Progress', Date Submitted Dec 1, 2026, no confirmation number issued). A reply to Natasha confirming the submission was sent the same day (To header verified).",
           "2026-12-10 08:22 AM PT — Natasha EMAILED (jobs Gmail; read by the 2026-12-10 morning email monitor) 'Checking In': heard from Frank that Rui 'wasn't able to make the interview this week'; asked whether Rui is still interested in continuing or would like to withdraw his application for JR5795. See Eric Jones history for the reply (sent ~10:04 AM PT, Cc Natasha) and the Dec 17 / Dec 18 sequence; Rui accepted Fri Dec 18, 13:00–13:45 PT and the acceptance reply was sent to Eric with Natasha Cc'd.",
-          "2026-12-17 01:25 PM PT — RESCHEDULE reply SENT (to Eric Jones, cc Natasha Kelleher; at Rui's direction): Fri Dec 18 HM chat conflicts with Rui's Coupang offsite Fri 12:00-15:00 PT; proposed Fri Dec 18 10:00-10:45 or 11:00-11:45 AM PT, or Dec 29 / Dec 30 / Jan 2 at 13:00-14:00 PT. Natasha auto-reply: OOO Dec 14, 2026-Jan 1, 2027, checking inbox daily. Eric had sent a Rooster RESPONSE REQUESTED reminder at 13:00 PT for the Dec 18 13:00 slot. Awaiting Etsy's pick; original Dec 18 13:00 calendar event stands until Etsy confirms a move."
+          "2026-12-17 01:25 PM PT — RESCHEDULE reply SENT (to Eric Jones, cc Natasha Kelleher; at Rui's direction): Fri Dec 18 HM chat conflicts with Rui's Coupang offsite Fri 12:00-15:00 PT; proposed Fri Dec 18 10:00-10:45 or 11:00-11:45 AM PT, or Dec 29 / Dec 30 / Jan 2 at 13:00-14:00 PT. Natasha auto-reply: OOO Dec 14, 2026-Jan 1, 2027, checking inbox daily. Eric had sent a Rooster RESPONSE REQUESTED reminder at 13:00 PT for the Dec 18 13:00 slot. Awaiting Etsy's pick; original Dec 18 13:00 calendar event stands until Etsy confirms a move.",
+          "2026-12-18 07:14 AM PT — Eric EMAILED (jobs Gmail; read by the 2026-12-18 morning email monitor): interview confirmation + updated calendar invitation moving the Frank Yang HM interview to TODAY Fri Dec 18, 11:00-11:45 AM PT (the 11:00 option from Rui's Dec 17 reschedule proposal). Google Meet: https://meet.google.com/you-yicy-cri ; phone +1 484-420-7820 PIN 773591764. Camera on; no real-time generative AI; Gemini note-taking consent asked verbally. Morning monitor DELETED the old 13:00 calendar event and CREATED the new 11:00-11:45 event, and SENT a confirmation/thank-you reply to Eric in-thread."
         ]
       },
       {
@@ -2192,7 +2193,9 @@ const COMPANIES = [
           "2026-12-10 12:32 PM PT — Eric EMAILED (reply thread, Cc Natasha Kelleher): thanked Rui for the clarification, said he is 'not entirely sure what happened or whether an email was inadvertently sent on my behalf'; Dec 17 no longer works (something came up on Frank's EA's end); proposed Fri Dec 18: 09:45–10:30 AM PT, or 1:00 PM PT or later (preferred).",
           "2026-12-10 — Rui accepted Fri Dec 18, 13:00–13:45 PT. Acceptance reply SENT (To Eric Jones, Cc Natasha Kelleher): accepted Fri Dec 18, 13:00 PT. Rooster availability form filled with Dec 18, 13:00 only. Awaiting Etsy's formal invite before a calendar event is built.",
           "2026-12-11 07:22 AM PT — Eric EMAILED (jobs Gmail; read by the 2026-12-11 morning email monitor): formal Google Meet confirmation for Fri Dec 18, 2026, 1:00–1:45 PM PT with Frank Yang (VP Eng, ML) for Senior Staff MLE JR5795 — NEW Meet link https://meet.google.com/owr-axyb-ijh (replaces the withdrawn Dec 17 link fmb-fqzn-usy), phone +1 484-268-2554 PIN 320391421, JD attached. Invite policy: camera on, no generative AI for real-time responses; Frank may ask verbal consent for Gemini note-taking (declinable/withdrawable, no candidacy effect). Calendar event created (primary, id aqh3ifltn9fm2smm56g462kf4o, full context + company brief + talking points); Dec 18 12:00–15:00 checked free, no duplicate. No reply needed.",
-          "2026-12-17 01:25 PM PT — RESCHEDULE reply SENT (to Eric Jones, cc Natasha Kelleher; at Rui's direction): Fri Dec 18 HM chat conflicts with Rui's Coupang offsite Fri 12:00-15:00 PT; proposed Fri Dec 18 10:00-10:45 or 11:00-11:45 AM PT, or Dec 29 / Dec 30 / Jan 2 at 13:00-14:00 PT. Natasha auto-reply: OOO Dec 14, 2026-Jan 1, 2027, checking inbox daily. Eric had sent a Rooster RESPONSE REQUESTED reminder at 13:00 PT for the Dec 18 13:00 slot. Awaiting Etsy's pick; original Dec 18 13:00 calendar event stands until Etsy confirms a move."
+          "2026-12-17 01:25 PM PT — RESCHEDULE reply SENT (to Eric Jones, cc Natasha Kelleher; at Rui's direction): Fri Dec 18 HM chat conflicts with Rui's Coupang offsite Fri 12:00-15:00 PT; proposed Fri Dec 18 10:00-10:45 or 11:00-11:45 AM PT, or Dec 29 / Dec 30 / Jan 2 at 13:00-14:00 PT. Natasha auto-reply: OOO Dec 14, 2026-Jan 1, 2027, checking inbox daily. Eric had sent a Rooster RESPONSE REQUESTED reminder at 13:00 PT for the Dec 18 13:00 slot. Awaiting Etsy's pick; original Dec 18 13:00 calendar event stands until Etsy confirms a move.",
+          "2026-12-18 07:14 AM PT — Eric EMAILED (jobs Gmail; read by the 2026-12-18 morning email monitor): interview confirmation + updated calendar invitation moving the Frank Yang HM interview to TODAY Fri Dec 18, 11:00-11:45 AM PT (the 11:00 option from Rui's Dec 17 reschedule proposal). Google Meet: https://meet.google.com/you-yicy-cri ; phone +1 484-420-7820 PIN 773591764. Camera on; no real-time generative AI; Gemini note-taking consent asked verbally. Morning monitor DELETED the old 13:00 calendar event and CREATED the new 11:00-11:45 event, and SENT a confirmation/thank-you reply to Eric in-thread.",
+          "2026-12-18 09:32 AM PT — Eric REPLIED (jobs Gmail; read by the 2026-12-18 midday email monitor) to Rui's confirmation: 'ok, thank you. Make sure to use the newest confirmation email to access the meeting link today.' Closing acknowledgment only; no reply due/sent. The Frank Yang HM interview took place today 11:00-11:45 AM PT per the morning reschedule."
         ]
       },
       {
@@ -2263,6 +2266,10 @@ const COMPANIES = [
       {
         "date": "2026-12-17",
         "text": "RESCHEDULE REQUESTED Thu Dec 17: Eric Jones sent a Rooster reminder 13:00 PT for Fri Dec 18, 13:00-13:45 PT HM chat with Frank Yang. Reschedule reply SENT 13:25 PT (to Eric, cc Natasha): Coupang offsite Fri 12:00-15:00 PT conflicts; proposed Fri Dec 18 10:00 or 11:00 AM PT, or Dec 29 / Dec 30 / Jan 2 at 13:00-14:00 PT. Natasha OOO Dec 14-Jan 1 (checking daily). Awaiting Etsy's pick; Dec 18 13:00 event stands until confirmed moved."
+      },
+      {
+        "date": "2026-12-18",
+        "text": "RESCHEDULE CONFIRMED + HM INTERVIEW HELD Fri Dec 18: Eric Jones emailed 07:14 AM PT confirming the Frank Yang (VP Eng, ML) HM interview moved to TODAY 11:00-11:45 AM PT (Google Meet you-yicy-cri), superseding the 13:00 slot that conflicted with Rui's Coupang offsite. Old 13:00 calendar event deleted, new 11:00 event created, confirmation reply sent. Eric acknowledged 09:32 AM PT (use the newest confirmation email). Interview held as rescheduled 11:00-11:45 AM PT; awaiting Etsy's next steps. Note: the 11:00 slot overlapped Stratford's 11:30 Jeff pickup — Yimeng handled the pickup (X Arts camp was cancelled that day)."
       }
     ],
     "intel": {
@@ -2296,10 +2303,17 @@ const COMPANIES = [
       },
       {
         "date": "2026-12-18",
-        "time": "1:00–1:45 PM PT",
-        "title": "Hiring Manager interview — CONFIRMED (formal invite received)",
+        "time": "11:00–11:45 AM PT",
+        "title": "Hiring Manager interview — HELD (rescheduled)",
         "people": "Frank Yang (VP Eng, ML); coordinator Eric Jones; Talent Partner Natasha Kelleher",
-        "notes": "Google Meet https://meet.google.com/owr-axyb-ijh, phone +1 484-268-2554 PIN 320391421 — formal invite received Fri Dec 11, 07:22 AM PT from Eric Jones (jobs Gmail), replacing the withdrawn Dec 17 link fmb-fqzn-usy. Calendar event aqh3ifltn9fm2smm56g462kf4o created Dec 11 with full context, company brief, talking points and questions to ask. Policy in invite: camera on; no generative AI for real-time responses; Frank may ask verbal consent for Gemini note-taking (declinable/withdrawable). Role: Senior Staff MLE JR5795 (Search/Recs/Ads)."
+        "notes": "Google Meet https://meet.google.com/you-yicy-cri, phone +1 484-420-7820 PIN 773591764 — reschedule confirmed Fri Dec 18, 07:14 AM PT by Eric Jones (jobs Gmail), superseding the 13:00 slot (Coupang offsite conflict). Old 13:00 calendar event deleted, new event created (gfoj4e9l2m09tbbdosihg4uqjk); confirmation reply sent. Eric acknowledged 09:32 AM PT. Held as rescheduled; awaiting next steps. Role: Senior Staff MLE JR5795 (Search/Recs/Ads)."
+      },
+      {
+        "date": "2026-12-18",
+        "time": "1:00–1:45 PM PT",
+        "title": "Hiring Manager interview — CONFIRMED (formal invite received) — SUPERSEDED by 11:00 AM reschedule Dec 18",
+        "people": "Frank Yang (VP Eng, ML); coordinator Eric Jones; Talent Partner Natasha Kelleher",
+        "notes": "Google Meet https://meet.google.com/owr-axyb-ijh, phone +1 484-268-2554 PIN 320391421 — formal invite received Fri Dec 11, 07:22 AM PT from Eric Jones (jobs Gmail), replacing the withdrawn Dec 17 link fmb-fqzn-usy. Calendar event aqh3ifltn9fm2smm56g462kf4o created Dec 11 with full context, company brief, talking points and questions to ask. Policy in invite: camera on; no generative AI for real-time responses; Frank may ask verbal consent for Gemini note-taking (declinable/withdrawable). Role: Senior Staff MLE JR5795 (Search/Recs/Ads). SUPERSEDED Dec 18, 07:14 AM PT: moved to 11:00-11:45 AM PT (see held entry)."
       }
     ]
   },
@@ -5235,7 +5249,8 @@ const COMPANIES = [
         "history": [
           "2026-12-09 02:51 PM PT — Cold INBOUND email (career Gmail; read by the 2026-12-09 evening email monitor, brittany.green@onequince.com): pitching an (Applied) Data Scientist, Growth team role at Staff or Principal level — owns decision engines and automated bidding infrastructure behind performance marketing across 40+ business units; 0-to-1 production models; asked for a few minutes to chat that week. Per the cold-inbound rule, diligence was done first and NO reply was sent — awaiting Rui's decision.",
           "2026-12-09 — Diligence (2026-12-09 evening email monitor; comp first): Quince verified SF-based DTC / manufacturer-to-consumer retailer; Series E $500M at $10.1B (ICONIQ-led), revenue >$1B in 2025 (email claims $1.9B, doubling YoY) — fits Rui's Series C-F / $3B-$30B band. Comp: no band in the email; public postings show Staff DS base median ~$252-253K, highest Staff DS posting $287.5-315K base — base alone well below the ~$500K Senior Staff TC anchor, so comp is UNVERIFIED / likely short until Brittany states a range. Caveat: Data Scientist title/track, not MLE/platform. Recommendation: borderline — do NOT book until she confirms (1) Staff vs Principal level and (2) comp range. No reply sent.",
-          "2026-12-14 01:23 PM PT — Brittany FOLLOWED UP (career Gmail; read by the 2026-12-14 midday email monitor): bump on her Dec 9 cold inbound for the Growth DS (Staff/Principal) role, asking for 15 minutes this week. NO reply sent — still awaiting Rui's decision from Dec 9. Recommendation unchanged: ask level (Staff vs Principal) + comp range before any intro call."
+          "2026-12-14 01:23 PM PT — Brittany FOLLOWED UP (career Gmail; read by the 2026-12-14 midday email monitor): bump on her Dec 9 cold inbound for the Growth DS (Staff/Principal) role, asking for 15 minutes this week. NO reply sent — still awaiting Rui's decision from Dec 9. Recommendation unchanged: ask level (Staff vs Principal) + comp range before any intro call.",
+          "2026-12-18 09:28 AM PT — Brittany FOLLOWED UP again (career Gmail; read by the 2026-12-18 morning email monitor): 'Last note from me' final bump on her Dec 9 cold inbound for the Growth team (Applied) Data Scientist role. No reply sent — cold inbound still held for Rui, unchanged."
         ]
       }
     ],
@@ -5247,6 +5262,10 @@ const COMPANIES = [
       {
         "date": "2026-12-14",
         "text": "Brittany Green FOLLOWED UP Mon Dec 14, 1:23 PM PT on her Dec 9 Quince Growth DS pitch, asking for 15 minutes this week. No reply sent; still awaiting Rui's decision. Recommendation unchanged: confirm Staff vs Principal level and comp range first."
+      },
+      {
+        "date": "2026-12-18",
+        "text": "Final bump Fri Dec 18, 09:28 AM PT from Brittany Green ('Last note from me') on her Dec 9 Quince Growth DS pitch. No reply sent; still awaiting Rui's decision. Recommendation unchanged: confirm Staff vs Principal level and comp range first."
       }
     ],
     "intel": {
@@ -7268,7 +7287,8 @@ const COMPANIES = [
         "history": [
           "2026-12-14 09:56 AM PT — Cold INBOUND email (career Gmail; read by the 2026-12-14 midday email monitor): pitching Sr. AI Engineer, Evaluation and Optimization (email body also says Senior Software Engineer) — own model quality/latency/cost evaluation, experimentation and rollout systems for HOAi, Vantaca's AI workforce platform; TypeScript-first. Per the cold-inbound rule, diligence was done first and NO reply was sent — awaiting Rui's decision.",
           "2026-12-14 — Diligence (2026-12-14 midday email monitor; comp first): Vantaca verified — AI-first HOA management SaaS, HQ Wilmington NC; $300M+ Cove Hill growth investment Oct 2025 at $1.25B valuation, JMI Equity also in, total funding ~$605M. Fit vs Rui's filters: $1.25B valuation is below his $3B-$30B band; narrow HOA vertical; role pitched at Senior level, below Senior Staff target; PE growth-equity backed, so equity is not IPO-path. Tech content (LLM eval/cost/quality) does match his production-LLM background. Recommendation: likely PASS. No reply sent.",
-          "2026-12-17 12:22 PM PT — FOLLOW-UP BUMP (career Gmail; read by the 2026-12-17 midday email monitor): bump on his Dec 14 cold pitch for Sr. AI Engineer, Evaluation and Optimization (HOAi); adds 100% YoY growth and AI product $0 to millions in months; asks for a 15-20 min call. No comp stated, level still Senior. No reply sent (cold-inbound rule); Dec 14 diligence recommendation likely PASS unchanged, awaiting Rui."
+          "2026-12-17 12:22 PM PT — FOLLOW-UP BUMP (career Gmail; read by the 2026-12-17 midday email monitor): bump on his Dec 14 cold pitch for Sr. AI Engineer, Evaluation and Optimization (HOAi); adds 100% YoY growth and AI product $0 to millions in months; asks for a 15-20 min call. No comp stated, level still Senior. No reply sent (cold-inbound rule); Dec 14 diligence recommendation likely PASS unchanged, awaiting Rui.",
+          "2026-12-18 09:25 AM PT — Mike FOLLOWED UP again (career Gmail; read by the 2026-12-18 morning email monitor): another bump after his Dec 17 12:22 PM bump, on the Senior AI Engineer / HOAi pitch. No reply sent — cold inbound still held for Rui, unchanged; likely PASS recommendation unchanged."
         ]
       }
     ],
@@ -7280,6 +7300,10 @@ const COMPANIES = [
       {
         "date": "2026-12-17",
         "text": "Follow-up bump Thu Dec 17, 12:22 PM PT from Mike Shearer on his Dec 14 Vantaca Sr. AI Engineer (HOAi) cold pitch: adds 100% YoY growth, AI product $0 to millions; 15-20 min call ask. No comp, Senior level unchanged. No reply sent; likely PASS recommendation unchanged, awaiting Rui."
+      },
+      {
+        "date": "2026-12-18",
+        "text": "Another follow-up bump Fri Dec 18, 09:25 AM PT from Mike Shearer on his Dec 14 Vantaca Sr. AI Engineer (HOAi) cold pitch (second bump in two days, after Dec 17). No reply sent; likely PASS recommendation unchanged, awaiting Rui."
       }
     ],
     "intel": {
